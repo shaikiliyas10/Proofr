@@ -1,0 +1,98 @@
+id,name,role,startup,education,past_companies,hometown,email,email_status,email_method
+razorpay--harshil-mathur,Harshil Mathur,Co-founder & CEO,Razorpay,IIT Roorkee,Schlumberger,,harshil@razorpay.com,unverified,pattern_guess
+razorpay--shashank-kumar,Shashank Kumar,Co-founder & MD,Razorpay,IIT Roorkee,Microsoft,,shashank@razorpay.com,unverified,pattern_guess
+zerodha--nithin-kamath,Nithin Kamath,Founder & CEO,Zerodha,,,,nithin@zerodha.com,unverified,pattern_guess
+zerodha--nikhil-kamath,Nikhil Kamath,Co-founder,Zerodha,,,,nikhil@zerodha.com,unverified,pattern_guess
+cred--kunal-shah,Kunal Shah,Founder & CEO,CRED,Wilson College Mumbai,FreeCharge,Mumbai,kunal@cred.club,unverified,pattern_guess
+smallcase--vasanth-kamath,Vasanth Kamath,Founder & CEO,smallcase,IIT Kharagpur,Tracxn,Mangaluru,vasanth@smallcase.com,unverified,pattern_guess
+smallcase--anugrah-shrivastava,Anugrah Shrivastava,Co-founder,smallcase,IIT Kharagpur,Nomura,,anugrah@smallcase.com,unverified,pattern_guess
+smallcase--rohan-gupta,Rohan Gupta,Co-founder,smallcase,IIT Kharagpur,Goldman Sachs,,rohan@smallcase.com,unverified,pattern_guess
+jupiter--jitendra-gupta,Jitendra Gupta,Founder & CEO,Jupiter,,Citrus Pay; PayU,,jitendra@jupiter.money,unverified,pattern_guess
+juspay--vimal-kumar,Vimal Kumar,Founder & CEO,Juspay,,Amazon,,vimal@juspay.in,unverified,pattern_guess
+juspay--sheetal-lalwani,Sheetal Lalwani,Co-founder & COO,Juspay,,,,sheetal@juspay.in,unverified,pattern_guess
+zeta--bhavin-turakhia,Bhavin Turakhia,Co-founder & CEO,Zeta,,Directi; Flock; Radix,Mumbai,bhavin@zeta.tech,unverified,pattern_guess
+zeta--ramki-gaddipati,Ramki Gaddipati,Co-founder & CTO,Zeta,,Directi,,ramki@zeta.tech,unverified,pattern_guess
+navi--sachin-bansal,Sachin Bansal,Co-founder & CEO,Navi,IIT Delhi,Flipkart; Amazon,Chandigarh,sachin@navi.com,unverified,pattern_guess
+phonepe--sameer-nigam,Sameer Nigam,Co-founder & CEO,PhonePe,,Flipkart,,sameer@phonepe.com,unverified,pattern_guess
+phonepe--rahul-chari,Rahul Chari,Co-founder & CTO,PhonePe,,Flipkart,,rahul@phonepe.com,unverified,pattern_guess
+jar--misbah-ashraf,Misbah Ashraf,Co-founder & CEO,Jar,,Marsplay,,misbah@myjar.app,unverified,pattern_guess
+jar--nishchay-ag,Nishchay AG,Co-founder,Jar,,,,nishchay@myjar.app,unverified,pattern_guess
+postman--abhinav-asthana,Abhinav Asthana,Co-founder & CEO,Postman,BITS Pilani,Yahoo; TeliportMe,Basti,abhinav@postman.com,unverified,pattern_guess
+postman--ankit-sobti,Ankit Sobti,Co-founder & CTO,Postman,,Yahoo,,ankit@postman.com,unverified,pattern_guess
+postman--abhijit-kane,Abhijit Kane,Co-founder,Postman,BITS Pilani,TeliportMe,New Delhi,abhijit@postman.com,unverified,pattern_guess
+browserstack--ritesh-arora,Ritesh Arora,Co-founder & CEO,BrowserStack,IIT Bombay,,,ritesh@browserstack.com,unverified,pattern_guess
+browserstack--nakul-aggarwal,Nakul Aggarwal,Co-founder & CTO,BrowserStack,IIT Bombay,,,nakul@browserstack.com,unverified,pattern_guess
+sarvam-ai--vivek-raghavan,Vivek Raghavan,Co-founder,Sarvam AI,IIT Delhi; Carnegie Mellon University,UIDAI,,vivek@sarvam.ai,unverified,pattern_guess
+sarvam-ai--pratyush-kumar,Pratyush Kumar,Co-founder,Sarvam AI,IIT Bombay; ETH Zurich,IBM Research; Microsoft Research; AI4Bharat,,pratyush@sarvam.ai,unverified,pattern_guess
+composio--soham-ganatra,Soham Ganatra,Co-founder & CEO,Composio,IIT Bombay,Bureau; Cogno AI; Trexquant; Indeed; American Express,,soham@composio.dev,unverified,pattern_guess
+composio--karan-vaidya,Karan Vaidya,Co-founder & CTO,Composio,IIT Bombay,Google; Rubrik; Nirvana Insurance,,karan@composio.dev,unverified,pattern_guess
+truefoundry--nikunj-bajaj,Nikunj Bajaj,Co-founder & CEO,TrueFoundry,IIT Kharagpur; UC Berkeley,Meta; EntHire,Kolkata,nikunj@truefoundry.com,unverified,pattern_guess
+truefoundry--abhishek-choudhary,Abhishek Choudhary,Co-founder & CTO,TrueFoundry,IIT Kharagpur,Meta; EntHire,,abhishek@truefoundry.com,unverified,pattern_guess
+truefoundry--anuraag-gutgutia,Anuraag Gutgutia,Co-founder & COO,TrueFoundry,IIT Kharagpur,WorldQuant; EntHire,,anuraag@truefoundry.com,unverified,pattern_guess
+atlan--prukalpa-sankar,Prukalpa Sankar,Co-founder,Atlan,Nanyang Technological University,SocialCops,,prukalpa@atlan.com,unverified,pattern_guess
+atlan--varun-banka,Varun Banka,Co-founder,Atlan,,SocialCops,,varun@atlan.com,unverified,pattern_guess
+hasura--tanmai-gopal,Tanmai Gopal,Co-founder & CEO,Hasura,,,,tanmai@hasura.io,unverified,pattern_guess
+hasura--rajoshi-ghosh,Rajoshi Ghosh,Co-founder,Hasura,,,,rajoshi@hasura.io,unverified,pattern_guess
+krutrim--bhavish-aggarwal,Bhavish Aggarwal,Founder,Krutrim,IIT Bombay,Microsoft Research; Ola,Ludhiana,bhavish@olakrutrim.com,unverified,pattern_guess
+neysa--sharad-sanghi,Sharad Sanghi,Co-founder & CEO,Neysa,,Netmagic; NTT,Mumbai,sharad@neysa.ai,unverified,pattern_guess
+neysa--anindya-das,Anindya Das,Co-founder & CTO,Neysa,,Netmagic,,anindya@neysa.ai,unverified,pattern_guess
+uniphore--umesh-sachdev,Umesh Sachdev,Co-founder & CEO,Uniphore,,,,umesh@uniphore.com,unverified,pattern_guess
+uniphore--ravi-saraogi,Ravi Saraogi,Co-founder,Uniphore,,,,ravi@uniphore.com,unverified,pattern_guess
+observe-ai--swapnil-jain,Swapnil Jain,Co-founder & CEO,Observe.AI,,,,swapnil@observe.ai,unverified,pattern_guess
+observe-ai--akash-singh,Akash Singh,Co-founder & CTO,Observe.AI,,,,akash@observe.ai,unverified,pattern_guess
+innovaccer--abhinav-shashank,Abhinav Shashank,Co-founder & CEO,Innovaccer,IIT Kanpur,,,abhinav@innovaccer.com,unverified,pattern_guess
+innovaccer--kanav-hasija,Kanav Hasija,Co-founder,Innovaccer,IIT Kanpur,,,kanav@innovaccer.com,unverified,pattern_guess
+innovaccer--sandeep-gupta,Sandeep Gupta,Co-founder,Innovaccer,IIT Kanpur,,,sandeep@innovaccer.com,unverified,pattern_guess
+gupshup--beerud-sheth,Beerud Sheth,Co-founder & CEO,Gupshup,IIT Bombay; MIT,Elance,,beerud@gupshup.io,unverified,pattern_guess
+sprinto--girish-redekar,Girish Redekar,Co-founder & CEO,Sprinto,IIT Madras,Recruiterbox,,girish@sprinto.com,unverified,pattern_guess
+sprinto--raghuveer-kancherla,Raghuveer Kancherla,Co-founder,Sprinto,IIT Madras,Recruiterbox; Genpact; ZS Associates,,raghuveer@sprinto.com,unverified,pattern_guess
+darwinbox--jayant-paleti,Jayant Paleti,Co-founder,Darwinbox,,,,jayant@darwinbox.com,unverified,pattern_guess
+darwinbox--rohit-chennamaneni,Rohit Chennamaneni,Co-founder,Darwinbox,,,,rohit@darwinbox.com,unverified,pattern_guess
+darwinbox--chaitanya-peddi,Chaitanya Peddi,Co-founder,Darwinbox,,,,chaitanya@darwinbox.com,unverified,pattern_guess
+chargebee--krish-subramanian,Krish Subramanian,Co-founder & CEO,Chargebee,,,Chennai,krish@chargebee.com,unverified,pattern_guess
+rocketlane--srikrishnan-ganesan,Srikrishnan Ganesan,Co-founder & CEO,Rocketlane,,Konotor; Freshworks,Chennai,srikrishnan@rocketlane.com,unverified,pattern_guess
+whatfix--khadim-batti,Khadim Batti,Co-founder & CEO,Whatfix,,,,khadim@whatfix.com,unverified,pattern_guess
+whatfix--vara-kumar-namburu,Vara Kumar Namburu,Co-founder & CPO,Whatfix,,,,vara@whatfix.com,unverified,pattern_guess
+spotdraft--shashank-bijapur,Shashank Bijapur,Co-founder & CEO,SpotDraft,,,,shashank@spotdraft.com,unverified,pattern_guess
+spotdraft--madhav-bhagat,Madhav Bhagat,Co-founder & CTO,SpotDraft,,,,madhav@spotdraft.com,unverified,pattern_guess
+exotel--shivakumar-ganesan,Shivakumar Ganesan,Co-founder & CEO,Exotel,,,,shivakumar@exotel.com,unverified,pattern_guess
+zepto--aadit-palicha,Aadit Palicha,Co-founder & CEO,Zepto,Stanford University,KiranaKart,Mumbai,aadit@zeptonow.com,unverified,pattern_guess
+zepto--kaivalya-vohra,Kaivalya Vohra,Co-founder,Zepto,Stanford University,KiranaKart,Mumbai,kaivalya@zeptonow.com,unverified,pattern_guess
+rapido--aravind-sanka,Aravind Sanka,Co-founder & CEO,Rapido,IIT Bhubaneswar,Flipkart; theKarrier,,aravind@rapido.bike,unverified,pattern_guess
+rapido--pavan-guntupalli,Pavan Guntupalli,Co-founder,Rapido,IIT Kharagpur,Samsung; theKarrier,Telangana,pavan@rapido.bike,unverified,pattern_guess
+rapido--rishikesh-sr,Rishikesh SR,Co-founder,Rapido,PES University,,,rishikesh@rapido.bike,unverified,pattern_guess
+pocket-fm--rohan-nayak,Rohan Nayak,Co-founder & CEO,Pocket FM,IIT Kharagpur,Credit Suisse; Cube26; Paytm,New Delhi,rohan@pocketfm.com,unverified,pattern_guess
+pocket-fm--nishanth-ks,Nishanth KS,Co-founder,Pocket FM,IIT Kharagpur,,,nishanth@pocketfm.com,unverified,pattern_guess
+pocket-fm--prateek-dixit,Prateek Dixit,Co-founder & CTO,Pocket FM,,Flipkart; Grofers; Hike,,prateek@pocketfm.com,unverified,pattern_guess
+sharechat--ankush-sachdeva,Ankush Sachdeva,Co-founder & CEO,ShareChat,IIT Kanpur,,,ankush@sharechat.com,unverified,pattern_guess
+sharechat--bhanu-pratap-singh,Bhanu Pratap Singh,Co-founder,ShareChat,IIT Kanpur,,,bhanu@sharechat.com,unverified,pattern_guess
+sharechat--farid-ahsan,Farid Ahsan,Co-founder,ShareChat,IIT Kanpur,,,farid@sharechat.com,unverified,pattern_guess
+unacademy--gaurav-munjal,Gaurav Munjal,Co-founder & CEO,Unacademy,NMIMS,Flatchat,Jaipur,gaurav@unacademy.com,unverified,pattern_guess
+unacademy--roman-saini,Roman Saini,Co-founder,Unacademy,AIIMS Delhi,,,roman@unacademy.com,unverified,pattern_guess
+unacademy--hemesh-singh,Hemesh Singh,Co-founder & CTO,Unacademy,,,,hemesh@unacademy.com,unverified,pattern_guess
+scaler--abhimanyu-saxena,Abhimanyu Saxena,Co-founder,Scaler,IIIT Hyderabad,InterviewBit; Fab.com,,abhimanyu@scaler.com,unverified,pattern_guess
+scaler--anshuman-singh,Anshuman Singh,Co-founder,Scaler,IIIT Hyderabad,Facebook; InterviewBit,,anshuman@scaler.com,unverified,pattern_guess
+cult-fit--mukesh-bansal,Mukesh Bansal,Co-founder,Cult.fit,IIT Kanpur,Myntra; Flipkart,,mukesh@cult.fit,unverified,pattern_guess
+cult-fit--ankit-nagori,Ankit Nagori,Co-founder,Cult.fit,,Flipkart,,ankit@cult.fit,unverified,pattern_guess
+sugar-cosmetics--vineeta-singh,Vineeta Singh,Co-founder & CEO,SUGAR Cosmetics,IIT Madras; IIM Ahmedabad,,,vineeta@sugarcosmetics.com,unverified,pattern_guess
+sugar-cosmetics--kaushik-mukherjee,Kaushik Mukherjee,Co-founder & COO,SUGAR Cosmetics,IIM Ahmedabad,,,kaushik@sugarcosmetics.com,unverified,pattern_guess
+rebel-foods--jaydeep-barman,Jaydeep Barman,Co-founder & CEO,Rebel Foods,,Faasos,,jaydeep@rebelfoods.com,unverified,pattern_guess
+rebel-foods--kallol-banerjee,Kallol Banerjee,Co-founder,Rebel Foods,,Faasos,,kallol@rebelfoods.com,unverified,pattern_guess
+oyo--ritesh-agarwal,Ritesh Agarwal,Founder & CEO,OYO,,,Odisha,ritesh@oyorooms.com,unverified,pattern_guess
+licious--abhay-hanjura,Abhay Hanjura,Co-founder,Licious,,,,abhay@licious.in,unverified,pattern_guess
+licious--vivek-gupta,Vivek Gupta,Co-founder,Licious,,,,vivek@licious.in,unverified,pattern_guess
+atomberg--manoj-meena,Manoj Meena,Founder & MD,Atomberg,IIT Bombay,,Rajasthan,manoj@atomberg.com,unverified,pattern_guess
+atomberg--sibabrata-das,Sibabrata Das,Co-founder,Atomberg,IIT Bombay,,,sibabrata@atomberg.com,unverified,pattern_guess
+ultrahuman--mohit-kumar,Mohit Kumar,Co-founder & CEO,Ultrahuman,,Runnr; Zomato,,mohit@ultrahuman.com,unverified,pattern_guess
+ultrahuman--vatsal-singhal,Vatsal Singhal,Co-founder,Ultrahuman,,,,vatsal@ultrahuman.com,unverified,pattern_guess
+skyroot-aerospace--pawan-kumar-chandana,Pawan Kumar Chandana,Co-founder & CEO,Skyroot Aerospace,IIT Kharagpur,ISRO,,pawan@skyroot.in,unverified,pattern_guess
+skyroot-aerospace--naga-bharath-daka,Naga Bharath Daka,Co-founder & COO,Skyroot Aerospace,IIT Madras,ISRO; Xilinx,,naga@skyroot.in,unverified,pattern_guess
+agnikul-cosmos--srinath-ravichandran,Srinath Ravichandran,Co-founder & CEO,Agnikul Cosmos,,,Chennai,srinath@agnikul.in,unverified,pattern_guess
+agnikul-cosmos--moin-spm,Moin SPM,Co-founder & COO,Agnikul Cosmos,,,,moin@agnikul.in,unverified,pattern_guess
+pixxel--awais-ahmed,Awais Ahmed,Co-founder & CEO,Pixxel,BITS Pilani,,,awais@pixxel.space,unverified,pattern_guess
+pixxel--kshitij-khandelwal,Kshitij Khandelwal,Co-founder & CTO,Pixxel,BITS Pilani,,,kshitij@pixxel.space,unverified,pattern_guess
+exponent-energy--arun-vinayak,Arun Vinayak,Co-founder & CEO,Exponent Energy,,Ather Energy,,arun@exponent.energy,unverified,pattern_guess
+even-healthcare--mayank-banerjee,Mayank Banerjee,Co-founder,Even Healthcare,,,,mayank@even.in,unverified,pattern_guess
+even-healthcare--matilde-giglio,Matilde Giglio,Co-founder,Even Healthcare,,,,matilde@even.in,unverified,pattern_guess
+even-healthcare--alessandro-ialongo,Alessandro Ialongo,Co-founder,Even Healthcare,,,,alessandro@even.in,unverified,pattern_guess
+inmobi--naveen-tewari,Naveen Tewari,Founder & CEO,InMobi,IIT Kanpur; Harvard Business School,McKinsey,,naveen@inmobi.com,unverified,pattern_guess

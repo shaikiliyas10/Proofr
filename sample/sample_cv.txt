@@ -1,0 +1,24 @@
+Aarav Mehta
+aarav.mehta.demo@example.com | linkedin.com/in/aarav-mehta-demo | github.com/aarav-demo
+(Fictional sample CV for testing CommonGround)
+
+EDUCATION
+IIT Kharagpur — B.Tech, Computer Science and Engineering, 2021–2025, CGPA 8.6
+Delhi Public School, Kolkata — Class XII, 2021
+
+EXPERIENCE
+Software Engineer Intern at Flipkart, Bengaluru (May 2024 – Jul 2024)
+- Built a Python service that cut catalogue image-moderation time by 40%.
+- Deployed it on Kubernetes with Docker; wrote PostgreSQL migrations.
+ML Research Intern at IIT Kharagpur AI Lab (Dec 2023 – Feb 2024)
+- Fine-tuned small LLMs with PyTorch for Hindi and Bengali question answering (NLP).
+
+PROJECTS
+StockLens — React + Node.js dashboard that explains portfolio moves in plain English using LLMs. 1,200 users.
+Line-follower robot — embedded systems project with a PID controller (C++).
+
+SKILLS
+Python, PyTorch, Machine Learning, NLP, LLMs, React, Node.js, SQL, PostgreSQL, Docker, Kubernetes, AWS, System Design
+
+INTERESTS
+Robotics club lead, chess, music (guitar), stock markets, open source

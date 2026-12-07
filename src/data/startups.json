@@ -1,0 +1,6566 @@
+{
+ "generated_from": "data/startups.source.json",
+ "startups": [
+  {
+   "name": "Razorpay",
+   "domain": "razorpay.com",
+   "city": "Bengaluru",
+   "sector": "Fintech",
+   "sub_sector": "Payments infrastructure",
+   "stage": "Late stage",
+   "founded": 2014,
+   "what": "Payments, banking and payroll stack for Indian businesses.",
+   "tags": [
+    "payments",
+    "b2b",
+    "apis",
+    "yc"
+   ],
+   "sources": [
+    "https://razorpay.com/about/"
+   ],
+   "founders": [
+    {
+     "name": "Harshil Mathur",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Roorkee"
+     ],
+     "companies": [
+      "Schlumberger"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Roorkee graduate; co-founded Razorpay in 2014 and took it through Y Combinator.",
+     "id": "razorpay--harshil-mathur",
+     "email": {
+      "address": "harshil@razorpay.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "harshil@razorpay.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "harshil.mathur@razorpay.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "harshilmathur@razorpay.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "hmathur@razorpay.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "h.mathur@razorpay.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "harshil_mathur@razorpay.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "harshilm@razorpay.com"
+      },
+      {
+       "pattern": "last",
+       "address": "mathur@razorpay.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Harshil+Mathur+Razorpay"
+    },
+    {
+     "name": "Shashank Kumar",
+     "role": "Co-founder & MD",
+     "education": [
+      "IIT Roorkee"
+     ],
+     "companies": [
+      "Microsoft"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Roorkee graduate; worked at Microsoft before co-founding Razorpay.",
+     "id": "razorpay--shashank-kumar",
+     "email": {
+      "address": "shashank@razorpay.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "shashank@razorpay.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "shashank.kumar@razorpay.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "shashankkumar@razorpay.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "skumar@razorpay.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.kumar@razorpay.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "shashank_kumar@razorpay.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "shashankk@razorpay.com"
+      },
+      {
+       "pattern": "last",
+       "address": "kumar@razorpay.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Shashank+Kumar+Razorpay"
+    }
+   ],
+   "pitch": "is building the payments and banking stack for Indian businesses",
+   "id": "razorpay"
+  },
+  {
+   "name": "Zerodha",
+   "domain": "zerodha.com",
+   "city": "Bengaluru",
+   "sector": "Fintech",
+   "sub_sector": "Stock broking",
+   "stage": "Bootstrapped / profitable",
+   "founded": 2010,
+   "what": "India's largest discount broker; runs the Rainmatter climate and fintech fund.",
+   "tags": [
+    "investing",
+    "consumer",
+    "bootstrapped",
+    "open-source"
+   ],
+   "sources": [
+    "https://zerodha.com/about/"
+   ],
+   "founders": [
+    {
+     "name": "Nithin Kamath",
+     "role": "Founder & CEO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "trading",
+      "climate"
+     ],
+     "bio": "Former trader who started Zerodha in 2010 and kept it bootstrapped; backs climate startups through Rainmatter.",
+     "id": "zerodha--nithin-kamath",
+     "email": {
+      "address": "nithin@zerodha.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "nithin@zerodha.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "nithin.kamath@zerodha.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "nithinkamath@zerodha.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "nkamath@zerodha.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "n.kamath@zerodha.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "nithin_kamath@zerodha.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "nithink@zerodha.com"
+      },
+      {
+       "pattern": "last",
+       "address": "kamath@zerodha.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Nithin+Kamath+Zerodha"
+    },
+    {
+     "name": "Nikhil Kamath",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "investing",
+      "podcasting"
+     ],
+     "bio": "Co-founder of Zerodha and True Beacon; runs the WTF podcast and founder fund.",
+     "id": "zerodha--nikhil-kamath",
+     "email": {
+      "address": "nikhil@zerodha.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "nikhil@zerodha.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "nikhil.kamath@zerodha.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "nikhilkamath@zerodha.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "nkamath@zerodha.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "n.kamath@zerodha.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "nikhil_kamath@zerodha.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "nikhilk@zerodha.com"
+      },
+      {
+       "pattern": "last",
+       "address": "kamath@zerodha.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Nikhil+Kamath+Zerodha"
+    }
+   ],
+   "pitch": "made investing cheap and simple for millions of Indians without raising outside money",
+   "id": "zerodha"
+  },
+  {
+   "name": "CRED",
+   "domain": "cred.club",
+   "city": "Bengaluru",
+   "sector": "Fintech",
+   "sub_sector": "Consumer credit & rewards",
+   "stage": "Late stage",
+   "founded": 2018,
+   "what": "Members-only app for credit card bill payments, rewards and credit products.",
+   "tags": [
+    "consumer",
+    "design",
+    "credit"
+   ],
+   "sources": [
+    "https://cred.club/about"
+   ],
+   "founders": [
+    {
+     "name": "Kunal Shah",
+     "role": "Founder & CEO",
+     "education": [
+      "Wilson College Mumbai"
+     ],
+     "companies": [
+      "FreeCharge"
+     ],
+     "hometown": "Mumbai",
+     "school": "",
+     "interests": [
+      "philosophy",
+      "angel investing"
+     ],
+     "bio": "Philosophy graduate from Wilson College; founded FreeCharge (sold to Snapdeal in 2015) before starting CRED.",
+     "id": "cred--kunal-shah",
+     "email": {
+      "address": "kunal@cred.club",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "kunal@cred.club"
+      },
+      {
+       "pattern": "first.last",
+       "address": "kunal.shah@cred.club"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "kunalshah@cred.club"
+      },
+      {
+       "pattern": "flast",
+       "address": "kshah@cred.club"
+      },
+      {
+       "pattern": "f.last",
+       "address": "k.shah@cred.club"
+      },
+      {
+       "pattern": "first_last",
+       "address": "kunal_shah@cred.club"
+      },
+      {
+       "pattern": "firstl",
+       "address": "kunals@cred.club"
+      },
+      {
+       "pattern": "last",
+       "address": "shah@cred.club"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Kunal+Shah+CRED"
+    }
+   ],
+   "pitch": "rewards people for paying their credit card bills on time",
+   "id": "cred"
+  },
+  {
+   "name": "smallcase",
+   "domain": "smallcase.com",
+   "city": "Bengaluru",
+   "sector": "Fintech",
+   "sub_sector": "Wealth / investing",
+   "stage": "Growth",
+   "founded": 2015,
+   "what": "Thematic model portfolios of stocks and ETFs, distributed through brokers.",
+   "tags": [
+    "investing",
+    "b2b2c",
+    "apis"
+   ],
+   "sources": [
+    "https://www.smallcase.com/",
+    "https://yourstory.com/2021/10/turning-point-smallcase-zerodha-stock-trading"
+   ],
+   "founders": [
+    {
+     "name": "Vasanth Kamath",
+     "role": "Founder & CEO",
+     "education": [
+      "IIT Kharagpur"
+     ],
+     "companies": [
+      "Tracxn"
+     ],
+     "hometown": "Mangaluru",
+     "school": "",
+     "interests": [
+      "stock markets"
+     ],
+     "bio": "IIT Kharagpur graduate; one of Tracxn's first analysts before starting smallcase with two hostel-mates.",
+     "id": "smallcase--vasanth-kamath",
+     "email": {
+      "address": "vasanth@smallcase.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "vasanth@smallcase.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "vasanth.kamath@smallcase.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "vasanthkamath@smallcase.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "vkamath@smallcase.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "v.kamath@smallcase.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "vasanth_kamath@smallcase.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "vasanthk@smallcase.com"
+      },
+      {
+       "pattern": "last",
+       "address": "kamath@smallcase.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Vasanth+Kamath+smallcase"
+    },
+    {
+     "name": "Anugrah Shrivastava",
+     "role": "Co-founder",
+     "education": [
+      "IIT Kharagpur"
+     ],
+     "companies": [
+      "Nomura"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Kharagpur graduate; built equity structured products at Nomura before smallcase.",
+     "id": "smallcase--anugrah-shrivastava",
+     "email": {
+      "address": "anugrah@smallcase.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "anugrah@smallcase.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "anugrah.shrivastava@smallcase.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "anugrahshrivastava@smallcase.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "ashrivastava@smallcase.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.shrivastava@smallcase.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "anugrah_shrivastava@smallcase.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "anugrahs@smallcase.com"
+      },
+      {
+       "pattern": "last",
+       "address": "shrivastava@smallcase.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Anugrah+Shrivastava+smallcase"
+    },
+    {
+     "name": "Rohan Gupta",
+     "role": "Co-founder",
+     "education": [
+      "IIT Kharagpur"
+     ],
+     "companies": [
+      "Goldman Sachs"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Kharagpur graduate; worked in technology at Goldman Sachs before co-founding smallcase.",
+     "id": "smallcase--rohan-gupta",
+     "email": {
+      "address": "rohan@smallcase.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "rohan@smallcase.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "rohan.gupta@smallcase.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "rohangupta@smallcase.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "rgupta@smallcase.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.gupta@smallcase.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "rohan_gupta@smallcase.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "rohang@smallcase.com"
+      },
+      {
+       "pattern": "last",
+       "address": "gupta@smallcase.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Rohan+Gupta+smallcase"
+    }
+   ],
+   "pitch": "turns stock and ETF investing into simple thematic portfolios",
+   "id": "smallcase"
+  },
+  {
+   "name": "Jupiter",
+   "domain": "jupiter.money",
+   "city": "Mumbai",
+   "sector": "Fintech",
+   "sub_sector": "Neobank",
+   "stage": "Growth",
+   "founded": 2019,
+   "what": "Mobile-first money app with savings, payments and credit.",
+   "tags": [
+    "consumer",
+    "banking"
+   ],
+   "sources": [
+    "https://jupiter.money/about-us/"
+   ],
+   "founders": [
+    {
+     "name": "Jitendra Gupta",
+     "role": "Founder & CEO",
+     "education": [],
+     "companies": [
+      "Citrus Pay",
+      "PayU"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Founded Citrus Pay, which was acquired by PayU, then started Jupiter.",
+     "id": "jupiter--jitendra-gupta",
+     "email": {
+      "address": "jitendra@jupiter.money",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "jitendra@jupiter.money"
+      },
+      {
+       "pattern": "first.last",
+       "address": "jitendra.gupta@jupiter.money"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "jitendragupta@jupiter.money"
+      },
+      {
+       "pattern": "flast",
+       "address": "jgupta@jupiter.money"
+      },
+      {
+       "pattern": "f.last",
+       "address": "j.gupta@jupiter.money"
+      },
+      {
+       "pattern": "first_last",
+       "address": "jitendra_gupta@jupiter.money"
+      },
+      {
+       "pattern": "firstl",
+       "address": "jitendrag@jupiter.money"
+      },
+      {
+       "pattern": "last",
+       "address": "gupta@jupiter.money"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Jitendra+Gupta+Jupiter"
+    }
+   ],
+   "pitch": "is rethinking everyday banking as a mobile-first money app",
+   "id": "jupiter"
+  },
+  {
+   "name": "Juspay",
+   "domain": "juspay.in",
+   "city": "Bengaluru",
+   "sector": "Fintech",
+   "sub_sector": "Payments infrastructure",
+   "stage": "Growth",
+   "founded": 2012,
+   "what": "Payment orchestration used by large Indian apps; builds the open-source Hyperswitch.",
+   "tags": [
+    "payments",
+    "open-source",
+    "b2b",
+    "functional programming"
+   ],
+   "sources": [
+    "https://juspay.io/in/about-us"
+   ],
+   "founders": [
+    {
+     "name": "Vimal Kumar",
+     "role": "Founder & CEO",
+     "education": [],
+     "companies": [
+      "Amazon"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Former Amazon engineer who founded Juspay in 2012.",
+     "id": "juspay--vimal-kumar",
+     "email": {
+      "address": "vimal@juspay.in",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "vimal@juspay.in"
+      },
+      {
+       "pattern": "first.last",
+       "address": "vimal.kumar@juspay.in"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "vimalkumar@juspay.in"
+      },
+      {
+       "pattern": "flast",
+       "address": "vkumar@juspay.in"
+      },
+      {
+       "pattern": "f.last",
+       "address": "v.kumar@juspay.in"
+      },
+      {
+       "pattern": "first_last",
+       "address": "vimal_kumar@juspay.in"
+      },
+      {
+       "pattern": "firstl",
+       "address": "vimalk@juspay.in"
+      },
+      {
+       "pattern": "last",
+       "address": "kumar@juspay.in"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Vimal+Kumar+Juspay"
+    },
+    {
+     "name": "Sheetal Lalwani",
+     "role": "Co-founder & COO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder and COO of Juspay.",
+     "id": "juspay--sheetal-lalwani",
+     "email": {
+      "address": "sheetal@juspay.in",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "sheetal@juspay.in"
+      },
+      {
+       "pattern": "first.last",
+       "address": "sheetal.lalwani@juspay.in"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "sheetallalwani@juspay.in"
+      },
+      {
+       "pattern": "flast",
+       "address": "slalwani@juspay.in"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.lalwani@juspay.in"
+      },
+      {
+       "pattern": "first_last",
+       "address": "sheetal_lalwani@juspay.in"
+      },
+      {
+       "pattern": "firstl",
+       "address": "sheetall@juspay.in"
+      },
+      {
+       "pattern": "last",
+       "address": "lalwani@juspay.in"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Sheetal+Lalwani+Juspay"
+    }
+   ],
+   "pitch": "powers payments for some of India's largest apps and open-sourced Hyperswitch",
+   "id": "juspay"
+  },
+  {
+   "name": "Zeta",
+   "domain": "zeta.tech",
+   "city": "Bengaluru",
+   "sector": "Fintech",
+   "sub_sector": "Banking tech",
+   "stage": "Late stage",
+   "founded": 2015,
+   "what": "Cloud-native core banking and card processing for banks.",
+   "tags": [
+    "b2b",
+    "banking",
+    "infra"
+   ],
+   "sources": [
+    "https://www.zeta.tech/in/about-us/"
+   ],
+   "founders": [
+    {
+     "name": "Bhavin Turakhia",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [
+      "Directi",
+      "Flock",
+      "Radix"
+     ],
+     "hometown": "Mumbai",
+     "school": "",
+     "interests": [],
+     "bio": "Serial founder behind Directi, Flock and Radix before co-founding Zeta.",
+     "id": "zeta--bhavin-turakhia",
+     "email": {
+      "address": "bhavin@zeta.tech",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "bhavin@zeta.tech"
+      },
+      {
+       "pattern": "first.last",
+       "address": "bhavin.turakhia@zeta.tech"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "bhavinturakhia@zeta.tech"
+      },
+      {
+       "pattern": "flast",
+       "address": "bturakhia@zeta.tech"
+      },
+      {
+       "pattern": "f.last",
+       "address": "b.turakhia@zeta.tech"
+      },
+      {
+       "pattern": "first_last",
+       "address": "bhavin_turakhia@zeta.tech"
+      },
+      {
+       "pattern": "firstl",
+       "address": "bhavint@zeta.tech"
+      },
+      {
+       "pattern": "last",
+       "address": "turakhia@zeta.tech"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Bhavin+Turakhia+Zeta"
+    },
+    {
+     "name": "Ramki Gaddipati",
+     "role": "Co-founder & CTO",
+     "education": [],
+     "companies": [
+      "Directi"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder and CTO of Zeta.",
+     "id": "zeta--ramki-gaddipati",
+     "email": {
+      "address": "ramki@zeta.tech",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "ramki@zeta.tech"
+      },
+      {
+       "pattern": "first.last",
+       "address": "ramki.gaddipati@zeta.tech"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "ramkigaddipati@zeta.tech"
+      },
+      {
+       "pattern": "flast",
+       "address": "rgaddipati@zeta.tech"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.gaddipati@zeta.tech"
+      },
+      {
+       "pattern": "first_last",
+       "address": "ramki_gaddipati@zeta.tech"
+      },
+      {
+       "pattern": "firstl",
+       "address": "ramkig@zeta.tech"
+      },
+      {
+       "pattern": "last",
+       "address": "gaddipati@zeta.tech"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Ramki+Gaddipati+Zeta"
+    }
+   ],
+   "pitch": "is rebuilding core banking and card processing for banks on the cloud",
+   "id": "zeta"
+  },
+  {
+   "name": "Navi",
+   "domain": "navi.com",
+   "city": "Bengaluru",
+   "sector": "Fintech",
+   "sub_sector": "Lending, insurance, UPI",
+   "stage": "Late stage",
+   "founded": 2018,
+   "what": "Consumer financial services: UPI payments, loans, insurance and mutual funds.",
+   "tags": [
+    "consumer",
+    "lending",
+    "upi"
+   ],
+   "sources": [
+    "https://navi.com/about-us"
+   ],
+   "founders": [
+    {
+     "name": "Sachin Bansal",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Delhi"
+     ],
+     "companies": [
+      "Flipkart",
+      "Amazon"
+     ],
+     "hometown": "Chandigarh",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Delhi graduate; co-founded Flipkart in 2007, then started Navi.",
+     "id": "navi--sachin-bansal",
+     "email": {
+      "address": "sachin@navi.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "sachin@navi.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "sachin.bansal@navi.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "sachinbansal@navi.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "sbansal@navi.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.bansal@navi.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "sachin_bansal@navi.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "sachinb@navi.com"
+      },
+      {
+       "pattern": "last",
+       "address": "bansal@navi.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Sachin+Bansal+Navi"
+    }
+   ],
+   "pitch": "is making loans, insurance and UPI payments simpler for Indian consumers",
+   "id": "navi"
+  },
+  {
+   "name": "PhonePe",
+   "domain": "phonepe.com",
+   "city": "Bengaluru",
+   "sector": "Fintech",
+   "sub_sector": "UPI payments",
+   "stage": "Late stage",
+   "founded": 2015,
+   "what": "India's largest UPI app, plus insurance, investing and commerce.",
+   "tags": [
+    "consumer",
+    "upi",
+    "scale"
+   ],
+   "sources": [
+    "https://www.phonepe.com/about-us/"
+   ],
+   "founders": [
+    {
+     "name": "Sameer Nigam",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [
+      "Flipkart"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Former Flipkart executive; co-founded PhonePe in 2015.",
+     "id": "phonepe--sameer-nigam",
+     "email": {
+      "address": "sameer@phonepe.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "sameer@phonepe.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "sameer.nigam@phonepe.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "sameernigam@phonepe.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "snigam@phonepe.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.nigam@phonepe.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "sameer_nigam@phonepe.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "sameern@phonepe.com"
+      },
+      {
+       "pattern": "last",
+       "address": "nigam@phonepe.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Sameer+Nigam+PhonePe"
+    },
+    {
+     "name": "Rahul Chari",
+     "role": "Co-founder & CTO",
+     "education": [],
+     "companies": [
+      "Flipkart"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Former Flipkart engineering leader; co-founded PhonePe and runs technology.",
+     "id": "phonepe--rahul-chari",
+     "email": {
+      "address": "rahul@phonepe.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "rahul@phonepe.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "rahul.chari@phonepe.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "rahulchari@phonepe.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "rchari@phonepe.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.chari@phonepe.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "rahul_chari@phonepe.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "rahulc@phonepe.com"
+      },
+      {
+       "pattern": "last",
+       "address": "chari@phonepe.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Rahul+Chari+PhonePe"
+    }
+   ],
+   "pitch": "runs India's largest UPI app and is expanding into insurance and investing",
+   "id": "phonepe"
+  },
+  {
+   "name": "Jar",
+   "domain": "myjar.app",
+   "city": "Bengaluru",
+   "sector": "Fintech",
+   "sub_sector": "Savings / digital gold",
+   "stage": "Growth",
+   "founded": 2021,
+   "what": "Daily micro-savings into digital gold for first-time savers.",
+   "tags": [
+    "consumer",
+    "bharat",
+    "savings"
+   ],
+   "sources": [
+    "https://www.myjar.app/"
+   ],
+   "founders": [
+    {
+     "name": "Misbah Ashraf",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [
+      "Marsplay"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Previously founded fashion platform Marsplay before co-founding Jar.",
+     "id": "jar--misbah-ashraf",
+     "email": {
+      "address": "misbah@myjar.app",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "misbah@myjar.app"
+      },
+      {
+       "pattern": "first.last",
+       "address": "misbah.ashraf@myjar.app"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "misbahashraf@myjar.app"
+      },
+      {
+       "pattern": "flast",
+       "address": "mashraf@myjar.app"
+      },
+      {
+       "pattern": "f.last",
+       "address": "m.ashraf@myjar.app"
+      },
+      {
+       "pattern": "first_last",
+       "address": "misbah_ashraf@myjar.app"
+      },
+      {
+       "pattern": "firstl",
+       "address": "misbaha@myjar.app"
+      },
+      {
+       "pattern": "last",
+       "address": "ashraf@myjar.app"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Misbah+Ashraf+Jar"
+    },
+    {
+     "name": "Nishchay AG",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Jar.",
+     "id": "jar--nishchay-ag",
+     "email": {
+      "address": "nishchay@myjar.app",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "nishchay@myjar.app"
+      },
+      {
+       "pattern": "first.last",
+       "address": "nishchay.ag@myjar.app"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "nishchayag@myjar.app"
+      },
+      {
+       "pattern": "flast",
+       "address": "nag@myjar.app"
+      },
+      {
+       "pattern": "f.last",
+       "address": "n.ag@myjar.app"
+      },
+      {
+       "pattern": "first_last",
+       "address": "nishchay_ag@myjar.app"
+      },
+      {
+       "pattern": "firstl",
+       "address": "nishchaya@myjar.app"
+      },
+      {
+       "pattern": "last",
+       "address": "ag@myjar.app"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Nishchay+AG+Jar"
+    }
+   ],
+   "pitch": "helps first-time savers build a daily savings habit",
+   "id": "jar"
+  },
+  {
+   "name": "Postman",
+   "domain": "postman.com",
+   "city": "Bengaluru",
+   "sector": "Developer tools",
+   "sub_sector": "API platform",
+   "stage": "Late stage",
+   "founded": 2014,
+   "what": "API collaboration platform used by tens of millions of developers.",
+   "tags": [
+    "devtools",
+    "apis",
+    "saas",
+    "global"
+   ],
+   "sources": [
+    "https://www.postman.com/company/about-postman/",
+    "https://yourstory.com/2020/07/postman-ceo-abhinav-asthana-untold-story"
+   ],
+   "founders": [
+    {
+     "name": "Abhinav Asthana",
+     "role": "Co-founder & CEO",
+     "education": [
+      "BITS Pilani"
+     ],
+     "companies": [
+      "Yahoo",
+      "TeliportMe"
+     ],
+     "hometown": "Basti",
+     "school": "",
+     "interests": [
+      "gaming",
+      "coding"
+     ],
+     "bio": "BITS Pilani (Goa) graduate from Basti, UP; interned at Yahoo, founded TeliportMe, then built Postman as a side project.",
+     "id": "postman--abhinav-asthana",
+     "email": {
+      "address": "abhinav@postman.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "abhinav@postman.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "abhinav.asthana@postman.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "abhinavasthana@postman.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "aasthana@postman.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.asthana@postman.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "abhinav_asthana@postman.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "abhinava@postman.com"
+      },
+      {
+       "pattern": "last",
+       "address": "asthana@postman.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Abhinav+Asthana+Postman"
+    },
+    {
+     "name": "Ankit Sobti",
+     "role": "Co-founder & CTO",
+     "education": [],
+     "companies": [
+      "Yahoo"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "gaming"
+     ],
+     "bio": "Met Abhinav at Yahoo, where they worked on API tooling; Postman's CTO.",
+     "id": "postman--ankit-sobti",
+     "email": {
+      "address": "ankit@postman.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "ankit@postman.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "ankit.sobti@postman.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "ankitsobti@postman.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "asobti@postman.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.sobti@postman.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "ankit_sobti@postman.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "ankits@postman.com"
+      },
+      {
+       "pattern": "last",
+       "address": "sobti@postman.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Ankit+Sobti+Postman"
+    },
+    {
+     "name": "Abhijit Kane",
+     "role": "Co-founder",
+     "education": [
+      "BITS Pilani"
+     ],
+     "companies": [
+      "TeliportMe"
+     ],
+     "hometown": "New Delhi",
+     "school": "",
+     "interests": [],
+     "bio": "BITS Pilani graduate born in New Delhi; worked at TeliportMe before co-founding Postman.",
+     "id": "postman--abhijit-kane",
+     "email": {
+      "address": "abhijit@postman.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "abhijit@postman.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "abhijit.kane@postman.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "abhijitkane@postman.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "akane@postman.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.kane@postman.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "abhijit_kane@postman.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "abhijitk@postman.com"
+      },
+      {
+       "pattern": "last",
+       "address": "kane@postman.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Abhijit+Kane+Postman"
+    }
+   ],
+   "pitch": "became the default tool for working with APIs",
+   "id": "postman"
+  },
+  {
+   "name": "BrowserStack",
+   "domain": "browserstack.com",
+   "city": "Mumbai",
+   "sector": "Developer tools",
+   "sub_sector": "Testing infrastructure",
+   "stage": "Late stage",
+   "founded": 2011,
+   "what": "Cloud platform for testing websites and apps on real browsers and devices.",
+   "tags": [
+    "devtools",
+    "saas",
+    "global",
+    "bootstrapped"
+   ],
+   "sources": [
+    "https://www.browserstack.com/company"
+   ],
+   "founders": [
+    {
+     "name": "Ritesh Arora",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Bombay"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Bombay graduate; bootstrapped BrowserStack to profitability before raising.",
+     "id": "browserstack--ritesh-arora",
+     "email": {
+      "address": "ritesh@browserstack.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "ritesh@browserstack.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "ritesh.arora@browserstack.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "ritesharora@browserstack.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "rarora@browserstack.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.arora@browserstack.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "ritesh_arora@browserstack.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "ritesha@browserstack.com"
+      },
+      {
+       "pattern": "last",
+       "address": "arora@browserstack.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Ritesh+Arora+BrowserStack"
+    },
+    {
+     "name": "Nakul Aggarwal",
+     "role": "Co-founder & CTO",
+     "education": [
+      "IIT Bombay"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Bombay graduate; co-founder and CTO of BrowserStack.",
+     "id": "browserstack--nakul-aggarwal",
+     "email": {
+      "address": "nakul@browserstack.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "nakul@browserstack.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "nakul.aggarwal@browserstack.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "nakulaggarwal@browserstack.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "naggarwal@browserstack.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "n.aggarwal@browserstack.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "nakul_aggarwal@browserstack.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "nakula@browserstack.com"
+      },
+      {
+       "pattern": "last",
+       "address": "aggarwal@browserstack.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Nakul+Aggarwal+BrowserStack"
+    }
+   ],
+   "pitch": "lets teams test on real browsers and devices from the cloud",
+   "id": "browserstack"
+  },
+  {
+   "name": "Sarvam AI",
+   "domain": "sarvam.ai",
+   "city": "Bengaluru",
+   "sector": "AI",
+   "sub_sector": "Indian-language LLMs",
+   "stage": "Early (Seed–Series B)",
+   "founded": 2023,
+   "what": "Builds foundation models and voice AI for Indian languages.",
+   "tags": [
+    "ai",
+    "llm",
+    "speech",
+    "indic"
+   ],
+   "sources": [
+    "https://www.sarvam.ai/about"
+   ],
+   "founders": [
+    {
+     "name": "Vivek Raghavan",
+     "role": "Co-founder",
+     "education": [
+      "IIT Delhi",
+      "Carnegie Mellon University"
+     ],
+     "companies": [
+      "UIDAI"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "public digital infrastructure"
+     ],
+     "bio": "IIT Delhi and CMU PhD; spent over a decade on Aadhaar at UIDAI before co-founding Sarvam.",
+     "id": "sarvam-ai--vivek-raghavan",
+     "email": {
+      "address": "vivek@sarvam.ai",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "vivek@sarvam.ai"
+      },
+      {
+       "pattern": "first.last",
+       "address": "vivek.raghavan@sarvam.ai"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "vivekraghavan@sarvam.ai"
+      },
+      {
+       "pattern": "flast",
+       "address": "vraghavan@sarvam.ai"
+      },
+      {
+       "pattern": "f.last",
+       "address": "v.raghavan@sarvam.ai"
+      },
+      {
+       "pattern": "first_last",
+       "address": "vivek_raghavan@sarvam.ai"
+      },
+      {
+       "pattern": "firstl",
+       "address": "vivekr@sarvam.ai"
+      },
+      {
+       "pattern": "last",
+       "address": "raghavan@sarvam.ai"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Vivek+Raghavan+Sarvam+AI"
+    },
+    {
+     "name": "Pratyush Kumar",
+     "role": "Co-founder",
+     "education": [
+      "IIT Bombay",
+      "ETH Zurich"
+     ],
+     "companies": [
+      "IBM Research",
+      "Microsoft Research",
+      "AI4Bharat"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "open-source AI",
+      "Indian languages"
+     ],
+     "bio": "IIT Bombay and ETH Zurich PhD; co-founded AI4Bharat at IIT Madras after IBM and Microsoft Research.",
+     "id": "sarvam-ai--pratyush-kumar",
+     "email": {
+      "address": "pratyush@sarvam.ai",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "pratyush@sarvam.ai"
+      },
+      {
+       "pattern": "first.last",
+       "address": "pratyush.kumar@sarvam.ai"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "pratyushkumar@sarvam.ai"
+      },
+      {
+       "pattern": "flast",
+       "address": "pkumar@sarvam.ai"
+      },
+      {
+       "pattern": "f.last",
+       "address": "p.kumar@sarvam.ai"
+      },
+      {
+       "pattern": "first_last",
+       "address": "pratyush_kumar@sarvam.ai"
+      },
+      {
+       "pattern": "firstl",
+       "address": "pratyushk@sarvam.ai"
+      },
+      {
+       "pattern": "last",
+       "address": "kumar@sarvam.ai"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Pratyush+Kumar+Sarvam+AI"
+    }
+   ],
+   "pitch": "is building foundation models and voice AI for Indian languages",
+   "id": "sarvam-ai"
+  },
+  {
+   "name": "Composio",
+   "domain": "composio.dev",
+   "city": "Bengaluru",
+   "sector": "AI",
+   "sub_sector": "Agent infrastructure",
+   "stage": "Early (Seed–Series B)",
+   "founded": 2023,
+   "what": "Tool-calling and integrations layer so AI agents can use real apps.",
+   "tags": [
+    "ai",
+    "agents",
+    "devtools",
+    "open-source"
+   ],
+   "sources": [
+    "https://composio.dev/",
+    "https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/"
+   ],
+   "founders": [
+    {
+     "name": "Soham Ganatra",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Bombay"
+     ],
+     "companies": [
+      "Bureau",
+      "Cogno AI",
+      "Trexquant",
+      "Indeed",
+      "American Express"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "physics olympiad"
+     ],
+     "bio": "IIT Bombay graduate; founding engineer and PM at startups before Composio. Met his co-founder at a Physics Olympiad camp.",
+     "id": "composio--soham-ganatra",
+     "email": {
+      "address": "soham@composio.dev",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "soham@composio.dev"
+      },
+      {
+       "pattern": "first.last",
+       "address": "soham.ganatra@composio.dev"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "sohamganatra@composio.dev"
+      },
+      {
+       "pattern": "flast",
+       "address": "sganatra@composio.dev"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.ganatra@composio.dev"
+      },
+      {
+       "pattern": "first_last",
+       "address": "soham_ganatra@composio.dev"
+      },
+      {
+       "pattern": "firstl",
+       "address": "sohamg@composio.dev"
+      },
+      {
+       "pattern": "last",
+       "address": "ganatra@composio.dev"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Soham+Ganatra+Composio"
+    },
+    {
+     "name": "Karan Vaidya",
+     "role": "Co-founder & CTO",
+     "education": [
+      "IIT Bombay"
+     ],
+     "companies": [
+      "Google",
+      "Rubrik",
+      "Nirvana Insurance"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "physics olympiad"
+     ],
+     "bio": "IIT Bombay CS graduate; built integrations at Rubrik and worked at Google before Composio.",
+     "id": "composio--karan-vaidya",
+     "email": {
+      "address": "karan@composio.dev",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "karan@composio.dev"
+      },
+      {
+       "pattern": "first.last",
+       "address": "karan.vaidya@composio.dev"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "karanvaidya@composio.dev"
+      },
+      {
+       "pattern": "flast",
+       "address": "kvaidya@composio.dev"
+      },
+      {
+       "pattern": "f.last",
+       "address": "k.vaidya@composio.dev"
+      },
+      {
+       "pattern": "first_last",
+       "address": "karan_vaidya@composio.dev"
+      },
+      {
+       "pattern": "firstl",
+       "address": "karanv@composio.dev"
+      },
+      {
+       "pattern": "last",
+       "address": "vaidya@composio.dev"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Karan+Vaidya+Composio"
+    }
+   ],
+   "pitch": "gives AI agents a reliable way to use real apps and tools",
+   "id": "composio"
+  },
+  {
+   "name": "TrueFoundry",
+   "domain": "truefoundry.com",
+   "city": "Bengaluru",
+   "sector": "AI",
+   "sub_sector": "ML / LLMOps platform",
+   "stage": "Early (Seed–Series B)",
+   "founded": 2021,
+   "what": "Platform for deploying and running ML models and LLM apps on your own cloud.",
+   "tags": [
+    "ai",
+    "mlops",
+    "infra",
+    "kubernetes"
+   ],
+   "sources": [
+    "https://www.truefoundry.com/about",
+    "https://surge.peakxv.com/startups/truefoundry/"
+   ],
+   "founders": [
+    {
+     "name": "Nikunj Bajaj",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Kharagpur",
+      "UC Berkeley"
+     ],
+     "companies": [
+      "Meta",
+      "EntHire"
+     ],
+     "hometown": "Kolkata",
+     "school": "",
+     "interests": [
+      "robotics"
+     ],
+     "bio": "IIT Kharagpur and UC Berkeley; led ML for a conversational AI product at Meta. Earlier co-founded EntHire (acquired by Info Edge).",
+     "id": "truefoundry--nikunj-bajaj",
+     "email": {
+      "address": "nikunj@truefoundry.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "nikunj@truefoundry.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "nikunj.bajaj@truefoundry.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "nikunjbajaj@truefoundry.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "nbajaj@truefoundry.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "n.bajaj@truefoundry.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "nikunj_bajaj@truefoundry.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "nikunjb@truefoundry.com"
+      },
+      {
+       "pattern": "last",
+       "address": "bajaj@truefoundry.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Nikunj+Bajaj+TrueFoundry"
+    },
+    {
+     "name": "Abhishek Choudhary",
+     "role": "Co-founder & CTO",
+     "education": [
+      "IIT Kharagpur"
+     ],
+     "companies": [
+      "Meta",
+      "EntHire"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "travel",
+      "music"
+     ],
+     "bio": "IIT Kharagpur graduate; Senior Staff Engineer in infrastructure at Meta before TrueFoundry.",
+     "id": "truefoundry--abhishek-choudhary",
+     "email": {
+      "address": "abhishek@truefoundry.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "abhishek@truefoundry.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "abhishek.choudhary@truefoundry.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "abhishekchoudhary@truefoundry.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "achoudhary@truefoundry.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.choudhary@truefoundry.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "abhishek_choudhary@truefoundry.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "abhishekc@truefoundry.com"
+      },
+      {
+       "pattern": "last",
+       "address": "choudhary@truefoundry.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Abhishek+Choudhary+TrueFoundry"
+    },
+    {
+     "name": "Anuraag Gutgutia",
+     "role": "Co-founder & COO",
+     "education": [
+      "IIT Kharagpur"
+     ],
+     "companies": [
+      "WorldQuant",
+      "EntHire"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "quant finance"
+     ],
+     "bio": "IIT Kharagpur graduate; VP of Portfolio Management at WorldQuant before TrueFoundry.",
+     "id": "truefoundry--anuraag-gutgutia",
+     "email": {
+      "address": "anuraag@truefoundry.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "anuraag@truefoundry.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "anuraag.gutgutia@truefoundry.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "anuraaggutgutia@truefoundry.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "agutgutia@truefoundry.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.gutgutia@truefoundry.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "anuraag_gutgutia@truefoundry.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "anuraagg@truefoundry.com"
+      },
+      {
+       "pattern": "last",
+       "address": "gutgutia@truefoundry.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Anuraag+Gutgutia+TrueFoundry"
+    }
+   ],
+   "pitch": "helps teams deploy ML models and LLM apps on their own cloud",
+   "id": "truefoundry"
+  },
+  {
+   "name": "Atlan",
+   "domain": "atlan.com",
+   "city": "New Delhi",
+   "sector": "Data / SaaS",
+   "sub_sector": "Data catalog & governance",
+   "stage": "Growth",
+   "founded": 2019,
+   "what": "Active metadata platform that helps data teams find, trust and govern data.",
+   "tags": [
+    "data",
+    "saas",
+    "global",
+    "remote"
+   ],
+   "sources": [
+    "https://atlan.com/about/"
+   ],
+   "founders": [
+    {
+     "name": "Prukalpa Sankar",
+     "role": "Co-founder",
+     "education": [
+      "Nanyang Technological University"
+     ],
+     "companies": [
+      "SocialCops"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "data for good"
+     ],
+     "bio": "NTU Singapore graduate; co-founded SocialCops, a data-for-good company, before Atlan.",
+     "id": "atlan--prukalpa-sankar",
+     "email": {
+      "address": "prukalpa@atlan.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "prukalpa@atlan.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "prukalpa.sankar@atlan.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "prukalpasankar@atlan.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "psankar@atlan.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "p.sankar@atlan.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "prukalpa_sankar@atlan.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "prukalpas@atlan.com"
+      },
+      {
+       "pattern": "last",
+       "address": "sankar@atlan.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Prukalpa+Sankar+Atlan"
+    },
+    {
+     "name": "Varun Banka",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [
+      "SocialCops"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founded SocialCops and then Atlan with Prukalpa Sankar.",
+     "id": "atlan--varun-banka",
+     "email": {
+      "address": "varun@atlan.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "varun@atlan.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "varun.banka@atlan.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "varunbanka@atlan.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "vbanka@atlan.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "v.banka@atlan.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "varun_banka@atlan.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "varunb@atlan.com"
+      },
+      {
+       "pattern": "last",
+       "address": "banka@atlan.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Varun+Banka+Atlan"
+    }
+   ],
+   "pitch": "helps data teams find, trust and govern their data",
+   "id": "atlan"
+  },
+  {
+   "name": "Hasura",
+   "domain": "hasura.io",
+   "city": "Bengaluru",
+   "sector": "Developer tools",
+   "sub_sector": "Data APIs (GraphQL)",
+   "stage": "Growth",
+   "founded": 2017,
+   "what": "Instant GraphQL and data APIs over your databases; open-source core.",
+   "tags": [
+    "devtools",
+    "open-source",
+    "graphql",
+    "apis"
+   ],
+   "sources": [
+    "https://hasura.io/about"
+   ],
+   "founders": [
+    {
+     "name": "Tanmai Gopal",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder and CEO of Hasura.",
+     "id": "hasura--tanmai-gopal",
+     "email": {
+      "address": "tanmai@hasura.io",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "tanmai@hasura.io"
+      },
+      {
+       "pattern": "first.last",
+       "address": "tanmai.gopal@hasura.io"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "tanmaigopal@hasura.io"
+      },
+      {
+       "pattern": "flast",
+       "address": "tgopal@hasura.io"
+      },
+      {
+       "pattern": "f.last",
+       "address": "t.gopal@hasura.io"
+      },
+      {
+       "pattern": "first_last",
+       "address": "tanmai_gopal@hasura.io"
+      },
+      {
+       "pattern": "firstl",
+       "address": "tanmaig@hasura.io"
+      },
+      {
+       "pattern": "last",
+       "address": "gopal@hasura.io"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Tanmai+Gopal+Hasura"
+    },
+    {
+     "name": "Rajoshi Ghosh",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Hasura.",
+     "id": "hasura--rajoshi-ghosh",
+     "email": {
+      "address": "rajoshi@hasura.io",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "rajoshi@hasura.io"
+      },
+      {
+       "pattern": "first.last",
+       "address": "rajoshi.ghosh@hasura.io"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "rajoshighosh@hasura.io"
+      },
+      {
+       "pattern": "flast",
+       "address": "rghosh@hasura.io"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.ghosh@hasura.io"
+      },
+      {
+       "pattern": "first_last",
+       "address": "rajoshi_ghosh@hasura.io"
+      },
+      {
+       "pattern": "firstl",
+       "address": "rajoshig@hasura.io"
+      },
+      {
+       "pattern": "last",
+       "address": "ghosh@hasura.io"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Rajoshi+Ghosh+Hasura"
+    }
+   ],
+   "pitch": "turns databases into instant GraphQL and data APIs",
+   "id": "hasura"
+  },
+  {
+   "name": "Krutrim",
+   "domain": "olakrutrim.com",
+   "city": "Bengaluru",
+   "sector": "AI",
+   "sub_sector": "AI models & cloud",
+   "stage": "Growth",
+   "founded": 2023,
+   "what": "Ola group's AI company building Indian LLMs and AI cloud.",
+   "tags": [
+    "ai",
+    "llm",
+    "cloud",
+    "indic"
+   ],
+   "sources": [
+    "https://www.olakrutrim.com/"
+   ],
+   "founders": [
+    {
+     "name": "Bhavish Aggarwal",
+     "role": "Founder",
+     "education": [
+      "IIT Bombay"
+     ],
+     "companies": [
+      "Microsoft Research",
+      "Ola"
+     ],
+     "hometown": "Ludhiana",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Bombay graduate; worked at Microsoft Research, then founded Ola, Ola Electric and Krutrim.",
+     "id": "krutrim--bhavish-aggarwal",
+     "email": {
+      "address": "bhavish@olakrutrim.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "bhavish@olakrutrim.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "bhavish.aggarwal@olakrutrim.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "bhavishaggarwal@olakrutrim.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "baggarwal@olakrutrim.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "b.aggarwal@olakrutrim.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "bhavish_aggarwal@olakrutrim.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "bhavisha@olakrutrim.com"
+      },
+      {
+       "pattern": "last",
+       "address": "aggarwal@olakrutrim.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Bhavish+Aggarwal+Krutrim"
+    }
+   ],
+   "pitch": "is building Indian AI models and AI cloud infrastructure",
+   "id": "krutrim"
+  },
+  {
+   "name": "Neysa",
+   "domain": "neysa.ai",
+   "city": "Mumbai",
+   "sector": "AI",
+   "sub_sector": "GPU cloud",
+   "stage": "Early (Seed–Series B)",
+   "founded": 2023,
+   "what": "AI acceleration cloud: GPU infrastructure and MLOps for Indian enterprises.",
+   "tags": [
+    "ai",
+    "cloud",
+    "infra",
+    "gpu"
+   ],
+   "sources": [
+    "https://neysa.ai/about-us/"
+   ],
+   "founders": [
+    {
+     "name": "Sharad Sanghi",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [
+      "Netmagic",
+      "NTT"
+     ],
+     "hometown": "Mumbai",
+     "school": "",
+     "interests": [],
+     "bio": "Founded data-centre company Netmagic (acquired by NTT) before co-founding Neysa.",
+     "id": "neysa--sharad-sanghi",
+     "email": {
+      "address": "sharad@neysa.ai",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "sharad@neysa.ai"
+      },
+      {
+       "pattern": "first.last",
+       "address": "sharad.sanghi@neysa.ai"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "sharadsanghi@neysa.ai"
+      },
+      {
+       "pattern": "flast",
+       "address": "ssanghi@neysa.ai"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.sanghi@neysa.ai"
+      },
+      {
+       "pattern": "first_last",
+       "address": "sharad_sanghi@neysa.ai"
+      },
+      {
+       "pattern": "firstl",
+       "address": "sharads@neysa.ai"
+      },
+      {
+       "pattern": "last",
+       "address": "sanghi@neysa.ai"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Sharad+Sanghi+Neysa"
+    },
+    {
+     "name": "Anindya Das",
+     "role": "Co-founder & CTO",
+     "education": [],
+     "companies": [
+      "Netmagic"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder and CTO of Neysa.",
+     "id": "neysa--anindya-das",
+     "email": {
+      "address": "anindya@neysa.ai",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "anindya@neysa.ai"
+      },
+      {
+       "pattern": "first.last",
+       "address": "anindya.das@neysa.ai"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "anindyadas@neysa.ai"
+      },
+      {
+       "pattern": "flast",
+       "address": "adas@neysa.ai"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.das@neysa.ai"
+      },
+      {
+       "pattern": "first_last",
+       "address": "anindya_das@neysa.ai"
+      },
+      {
+       "pattern": "firstl",
+       "address": "anindyad@neysa.ai"
+      },
+      {
+       "pattern": "last",
+       "address": "das@neysa.ai"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Anindya+Das+Neysa"
+    }
+   ],
+   "pitch": "is building GPU cloud infrastructure for AI in India",
+   "id": "neysa"
+  },
+  {
+   "name": "Uniphore",
+   "domain": "uniphore.com",
+   "city": "Chennai",
+   "sector": "AI",
+   "sub_sector": "Enterprise conversational AI",
+   "stage": "Late stage",
+   "founded": 2008,
+   "what": "Enterprise AI for customer conversations, started in IIT Madras's incubator.",
+   "tags": [
+    "ai",
+    "speech",
+    "enterprise",
+    "saas"
+   ],
+   "sources": [
+    "https://www.uniphore.com/company/"
+   ],
+   "founders": [
+    {
+     "name": "Umesh Sachdev",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founded Uniphore in 2008 inside the IIT Madras incubator; now CEO.",
+     "id": "uniphore--umesh-sachdev",
+     "email": {
+      "address": "umesh@uniphore.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "umesh@uniphore.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "umesh.sachdev@uniphore.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "umeshsachdev@uniphore.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "usachdev@uniphore.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "u.sachdev@uniphore.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "umesh_sachdev@uniphore.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "umeshs@uniphore.com"
+      },
+      {
+       "pattern": "last",
+       "address": "sachdev@uniphore.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Umesh+Sachdev+Uniphore"
+    },
+    {
+     "name": "Ravi Saraogi",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Uniphore.",
+     "id": "uniphore--ravi-saraogi",
+     "email": {
+      "address": "ravi@uniphore.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "ravi@uniphore.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "ravi.saraogi@uniphore.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "ravisaraogi@uniphore.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "rsaraogi@uniphore.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.saraogi@uniphore.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "ravi_saraogi@uniphore.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "ravis@uniphore.com"
+      },
+      {
+       "pattern": "last",
+       "address": "saraogi@uniphore.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Ravi+Saraogi+Uniphore"
+    }
+   ],
+   "pitch": "applies AI to enterprise customer conversations",
+   "id": "uniphore"
+  },
+  {
+   "name": "Observe.AI",
+   "domain": "observe.ai",
+   "city": "Bengaluru",
+   "sector": "AI",
+   "sub_sector": "Contact-centre AI",
+   "stage": "Growth",
+   "founded": 2017,
+   "what": "AI agents and analytics for contact centres.",
+   "tags": [
+    "ai",
+    "speech",
+    "saas",
+    "global"
+   ],
+   "sources": [
+    "https://www.observe.ai/company"
+   ],
+   "founders": [
+    {
+     "name": "Swapnil Jain",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder and CEO of Observe.AI.",
+     "id": "observe-ai--swapnil-jain",
+     "email": {
+      "address": "swapnil@observe.ai",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "swapnil@observe.ai"
+      },
+      {
+       "pattern": "first.last",
+       "address": "swapnil.jain@observe.ai"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "swapniljain@observe.ai"
+      },
+      {
+       "pattern": "flast",
+       "address": "sjain@observe.ai"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.jain@observe.ai"
+      },
+      {
+       "pattern": "first_last",
+       "address": "swapnil_jain@observe.ai"
+      },
+      {
+       "pattern": "firstl",
+       "address": "swapnilj@observe.ai"
+      },
+      {
+       "pattern": "last",
+       "address": "jain@observe.ai"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Swapnil+Jain+Observe.AI"
+    },
+    {
+     "name": "Akash Singh",
+     "role": "Co-founder & CTO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder and CTO of Observe.AI.",
+     "id": "observe-ai--akash-singh",
+     "email": {
+      "address": "akash@observe.ai",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "akash@observe.ai"
+      },
+      {
+       "pattern": "first.last",
+       "address": "akash.singh@observe.ai"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "akashsingh@observe.ai"
+      },
+      {
+       "pattern": "flast",
+       "address": "asingh@observe.ai"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.singh@observe.ai"
+      },
+      {
+       "pattern": "first_last",
+       "address": "akash_singh@observe.ai"
+      },
+      {
+       "pattern": "firstl",
+       "address": "akashs@observe.ai"
+      },
+      {
+       "pattern": "last",
+       "address": "singh@observe.ai"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Akash+Singh+Observe.AI"
+    }
+   ],
+   "pitch": "brings AI agents and analytics to contact centres",
+   "id": "observe-ai"
+  },
+  {
+   "name": "Innovaccer",
+   "domain": "innovaccer.com",
+   "city": "Noida",
+   "sector": "Healthtech",
+   "sub_sector": "Healthcare data & AI",
+   "stage": "Late stage",
+   "founded": 2014,
+   "what": "Healthcare data platform and AI used by US health systems; large engineering team in Noida.",
+   "tags": [
+    "healthtech",
+    "ai",
+    "data",
+    "global"
+   ],
+   "sources": [
+    "https://innovaccer.com/about-us"
+   ],
+   "founders": [
+    {
+     "name": "Abhinav Shashank",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Kanpur"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Kanpur graduate; co-founded Innovaccer.",
+     "id": "innovaccer--abhinav-shashank",
+     "email": {
+      "address": "abhinav@innovaccer.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "abhinav@innovaccer.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "abhinav.shashank@innovaccer.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "abhinavshashank@innovaccer.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "ashashank@innovaccer.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.shashank@innovaccer.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "abhinav_shashank@innovaccer.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "abhinavs@innovaccer.com"
+      },
+      {
+       "pattern": "last",
+       "address": "shashank@innovaccer.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Abhinav+Shashank+Innovaccer"
+    },
+    {
+     "name": "Kanav Hasija",
+     "role": "Co-founder",
+     "education": [
+      "IIT Kanpur"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Kanpur graduate; co-founder of Innovaccer.",
+     "id": "innovaccer--kanav-hasija",
+     "email": {
+      "address": "kanav@innovaccer.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "kanav@innovaccer.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "kanav.hasija@innovaccer.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "kanavhasija@innovaccer.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "khasija@innovaccer.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "k.hasija@innovaccer.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "kanav_hasija@innovaccer.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "kanavh@innovaccer.com"
+      },
+      {
+       "pattern": "last",
+       "address": "hasija@innovaccer.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Kanav+Hasija+Innovaccer"
+    },
+    {
+     "name": "Sandeep Gupta",
+     "role": "Co-founder",
+     "education": [
+      "IIT Kanpur"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Kanpur graduate; co-founder of Innovaccer.",
+     "id": "innovaccer--sandeep-gupta",
+     "email": {
+      "address": "sandeep@innovaccer.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "sandeep@innovaccer.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "sandeep.gupta@innovaccer.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "sandeepgupta@innovaccer.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "sgupta@innovaccer.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.gupta@innovaccer.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "sandeep_gupta@innovaccer.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "sandeepg@innovaccer.com"
+      },
+      {
+       "pattern": "last",
+       "address": "gupta@innovaccer.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Sandeep+Gupta+Innovaccer"
+    }
+   ],
+   "pitch": "unifies healthcare data and applies AI for health systems",
+   "id": "innovaccer"
+  },
+  {
+   "name": "Gupshup",
+   "domain": "gupshup.io",
+   "city": "Bengaluru",
+   "sector": "AI",
+   "sub_sector": "Conversational messaging",
+   "stage": "Late stage",
+   "founded": 2004,
+   "what": "Conversational messaging and AI agents on WhatsApp, RCS and SMS for businesses.",
+   "tags": [
+    "ai",
+    "messaging",
+    "b2b",
+    "apis"
+   ],
+   "sources": [
+    "https://www.gupshup.io/about-us"
+   ],
+   "founders": [
+    {
+     "name": "Beerud Sheth",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Bombay",
+      "MIT"
+     ],
+     "companies": [
+      "Elance"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founded Elance (which became Upwork) before founding Gupshup.",
+     "id": "gupshup--beerud-sheth",
+     "email": {
+      "address": "beerud@gupshup.io",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "beerud@gupshup.io"
+      },
+      {
+       "pattern": "first.last",
+       "address": "beerud.sheth@gupshup.io"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "beerudsheth@gupshup.io"
+      },
+      {
+       "pattern": "flast",
+       "address": "bsheth@gupshup.io"
+      },
+      {
+       "pattern": "f.last",
+       "address": "b.sheth@gupshup.io"
+      },
+      {
+       "pattern": "first_last",
+       "address": "beerud_sheth@gupshup.io"
+      },
+      {
+       "pattern": "firstl",
+       "address": "beeruds@gupshup.io"
+      },
+      {
+       "pattern": "last",
+       "address": "sheth@gupshup.io"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Beerud+Sheth+Gupshup"
+    }
+   ],
+   "pitch": "helps businesses run conversations and AI agents on WhatsApp and other channels",
+   "id": "gupshup"
+  },
+  {
+   "name": "Sprinto",
+   "domain": "sprinto.com",
+   "city": "Bengaluru",
+   "sector": "SaaS",
+   "sub_sector": "Security compliance automation",
+   "stage": "Growth",
+   "founded": 2020,
+   "what": "Automates SOC 2, ISO 27001 and other compliance programs for SaaS companies.",
+   "tags": [
+    "saas",
+    "security",
+    "b2b",
+    "global"
+   ],
+   "sources": [
+    "https://sprinto.com/about-us/",
+    "https://techcrunch.com/2024/04/09/sprinto-funding-security-compliance-management/"
+   ],
+   "founders": [
+    {
+     "name": "Girish Redekar",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Madras"
+     ],
+     "companies": [
+      "Recruiterbox"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "programming"
+     ],
+     "bio": "Second-time founder; bootstrapped Recruiterbox to 2,500+ customers before its 2018 acquisition.",
+     "id": "sprinto--girish-redekar",
+     "email": {
+      "address": "girish@sprinto.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "girish@sprinto.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "girish.redekar@sprinto.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "girishredekar@sprinto.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "gredekar@sprinto.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "g.redekar@sprinto.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "girish_redekar@sprinto.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "girishr@sprinto.com"
+      },
+      {
+       "pattern": "last",
+       "address": "redekar@sprinto.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Girish+Redekar+Sprinto"
+    },
+    {
+     "name": "Raghuveer Kancherla",
+     "role": "Co-founder",
+     "education": [
+      "IIT Madras"
+     ],
+     "companies": [
+      "Recruiterbox",
+      "Genpact",
+      "ZS Associates"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Recruiterbox co-founder and CTO; earlier at Genpact and ZS.",
+     "id": "sprinto--raghuveer-kancherla",
+     "email": {
+      "address": "raghuveer@sprinto.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "raghuveer@sprinto.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "raghuveer.kancherla@sprinto.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "raghuveerkancherla@sprinto.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "rkancherla@sprinto.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.kancherla@sprinto.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "raghuveer_kancherla@sprinto.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "raghuveerk@sprinto.com"
+      },
+      {
+       "pattern": "last",
+       "address": "kancherla@sprinto.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Raghuveer+Kancherla+Sprinto"
+    }
+   ],
+   "pitch": "automates security compliance like SOC 2 and ISO 27001",
+   "id": "sprinto"
+  },
+  {
+   "name": "Darwinbox",
+   "domain": "darwinbox.com",
+   "city": "Hyderabad",
+   "sector": "SaaS",
+   "sub_sector": "HR tech",
+   "stage": "Late stage",
+   "founded": 2015,
+   "what": "Enterprise HR platform covering hiring to payroll, built in Hyderabad.",
+   "tags": [
+    "saas",
+    "hrtech",
+    "enterprise"
+   ],
+   "sources": [
+    "https://darwinbox.com/about-us"
+   ],
+   "founders": [
+    {
+     "name": "Jayant Paleti",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Darwinbox.",
+     "id": "darwinbox--jayant-paleti",
+     "email": {
+      "address": "jayant@darwinbox.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "jayant@darwinbox.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "jayant.paleti@darwinbox.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "jayantpaleti@darwinbox.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "jpaleti@darwinbox.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "j.paleti@darwinbox.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "jayant_paleti@darwinbox.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "jayantp@darwinbox.com"
+      },
+      {
+       "pattern": "last",
+       "address": "paleti@darwinbox.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Jayant+Paleti+Darwinbox"
+    },
+    {
+     "name": "Rohit Chennamaneni",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Darwinbox.",
+     "id": "darwinbox--rohit-chennamaneni",
+     "email": {
+      "address": "rohit@darwinbox.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "rohit@darwinbox.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "rohit.chennamaneni@darwinbox.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "rohitchennamaneni@darwinbox.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "rchennamaneni@darwinbox.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.chennamaneni@darwinbox.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "rohit_chennamaneni@darwinbox.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "rohitc@darwinbox.com"
+      },
+      {
+       "pattern": "last",
+       "address": "chennamaneni@darwinbox.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Rohit+Chennamaneni+Darwinbox"
+    },
+    {
+     "name": "Chaitanya Peddi",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Darwinbox; leads product.",
+     "id": "darwinbox--chaitanya-peddi",
+     "email": {
+      "address": "chaitanya@darwinbox.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "chaitanya@darwinbox.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "chaitanya.peddi@darwinbox.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "chaitanyapeddi@darwinbox.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "cpeddi@darwinbox.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "c.peddi@darwinbox.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "chaitanya_peddi@darwinbox.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "chaitanyap@darwinbox.com"
+      },
+      {
+       "pattern": "last",
+       "address": "peddi@darwinbox.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Chaitanya+Peddi+Darwinbox"
+    }
+   ],
+   "pitch": "built an enterprise HR platform from Hyderabad for the world",
+   "id": "darwinbox"
+  },
+  {
+   "name": "Chargebee",
+   "domain": "chargebee.com",
+   "city": "Chennai",
+   "sector": "SaaS",
+   "sub_sector": "Subscription billing",
+   "stage": "Late stage",
+   "founded": 2011,
+   "what": "Subscription billing and revenue management for SaaS companies.",
+   "tags": [
+    "saas",
+    "billing",
+    "global"
+   ],
+   "sources": [
+    "https://www.chargebee.com/about/"
+   ],
+   "founders": [
+    {
+     "name": "Krish Subramanian",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [],
+     "hometown": "Chennai",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founded Chargebee in Chennai in 2011.",
+     "id": "chargebee--krish-subramanian",
+     "email": {
+      "address": "krish@chargebee.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "krish@chargebee.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "krish.subramanian@chargebee.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "krishsubramanian@chargebee.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "ksubramanian@chargebee.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "k.subramanian@chargebee.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "krish_subramanian@chargebee.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "krishs@chargebee.com"
+      },
+      {
+       "pattern": "last",
+       "address": "subramanian@chargebee.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Krish+Subramanian+Chargebee"
+    }
+   ],
+   "pitch": "runs subscription billing for SaaS companies globally",
+   "id": "chargebee"
+  },
+  {
+   "name": "Rocketlane",
+   "domain": "rocketlane.com",
+   "city": "Chennai",
+   "sector": "SaaS",
+   "sub_sector": "Customer onboarding / PSA",
+   "stage": "Early (Seed–Series B)",
+   "founded": 2020,
+   "what": "Customer onboarding and professional-services automation software.",
+   "tags": [
+    "saas",
+    "b2b",
+    "global"
+   ],
+   "sources": [
+    "https://www.rocketlane.com/about-us"
+   ],
+   "founders": [
+    {
+     "name": "Srikrishnan Ganesan",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [
+      "Konotor",
+      "Freshworks"
+     ],
+     "hometown": "Chennai",
+     "school": "",
+     "interests": [],
+     "bio": "Founded Konotor, which Freshworks acquired, before starting Rocketlane.",
+     "id": "rocketlane--srikrishnan-ganesan",
+     "email": {
+      "address": "srikrishnan@rocketlane.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "srikrishnan@rocketlane.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "srikrishnan.ganesan@rocketlane.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "srikrishnanganesan@rocketlane.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "sganesan@rocketlane.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.ganesan@rocketlane.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "srikrishnan_ganesan@rocketlane.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "srikrishnang@rocketlane.com"
+      },
+      {
+       "pattern": "last",
+       "address": "ganesan@rocketlane.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Srikrishnan+Ganesan+Rocketlane"
+    }
+   ],
+   "pitch": "makes customer onboarding and services delivery smoother",
+   "id": "rocketlane"
+  },
+  {
+   "name": "Whatfix",
+   "domain": "whatfix.com",
+   "city": "Bengaluru",
+   "sector": "SaaS",
+   "sub_sector": "Digital adoption",
+   "stage": "Late stage",
+   "founded": 2014,
+   "what": "In-app guidance and analytics to help users adopt enterprise software.",
+   "tags": [
+    "saas",
+    "enterprise",
+    "global"
+   ],
+   "sources": [
+    "https://whatfix.com/about-us/"
+   ],
+   "founders": [
+    {
+     "name": "Khadim Batti",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder and CEO of Whatfix.",
+     "id": "whatfix--khadim-batti",
+     "email": {
+      "address": "khadim@whatfix.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "khadim@whatfix.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "khadim.batti@whatfix.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "khadimbatti@whatfix.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "kbatti@whatfix.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "k.batti@whatfix.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "khadim_batti@whatfix.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "khadimb@whatfix.com"
+      },
+      {
+       "pattern": "last",
+       "address": "batti@whatfix.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Khadim+Batti+Whatfix"
+    },
+    {
+     "name": "Vara Kumar Namburu",
+     "role": "Co-founder & CPO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Whatfix; leads product.",
+     "id": "whatfix--vara-kumar-namburu",
+     "email": {
+      "address": "vara@whatfix.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "vara@whatfix.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "vara.namburu@whatfix.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "varanamburu@whatfix.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "vnamburu@whatfix.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "v.namburu@whatfix.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "vara_namburu@whatfix.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "varan@whatfix.com"
+      },
+      {
+       "pattern": "last",
+       "address": "namburu@whatfix.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Vara+Kumar+Namburu+Whatfix"
+    }
+   ],
+   "pitch": "helps people actually adopt the software their companies buy",
+   "id": "whatfix"
+  },
+  {
+   "name": "SpotDraft",
+   "domain": "spotdraft.com",
+   "city": "Bengaluru",
+   "sector": "SaaS",
+   "sub_sector": "Legal AI / contracts",
+   "stage": "Early (Seed–Series B)",
+   "founded": 2017,
+   "what": "AI contract management for in-house legal teams.",
+   "tags": [
+    "saas",
+    "ai",
+    "legaltech",
+    "global"
+   ],
+   "sources": [
+    "https://www.spotdraft.com/about-us"
+   ],
+   "founders": [
+    {
+     "name": "Shashank Bijapur",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "law"
+     ],
+     "bio": "Lawyer turned founder; CEO of SpotDraft.",
+     "id": "spotdraft--shashank-bijapur",
+     "email": {
+      "address": "shashank@spotdraft.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "shashank@spotdraft.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "shashank.bijapur@spotdraft.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "shashankbijapur@spotdraft.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "sbijapur@spotdraft.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.bijapur@spotdraft.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "shashank_bijapur@spotdraft.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "shashankb@spotdraft.com"
+      },
+      {
+       "pattern": "last",
+       "address": "bijapur@spotdraft.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Shashank+Bijapur+SpotDraft"
+    },
+    {
+     "name": "Madhav Bhagat",
+     "role": "Co-founder & CTO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder and CTO of SpotDraft.",
+     "id": "spotdraft--madhav-bhagat",
+     "email": {
+      "address": "madhav@spotdraft.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "madhav@spotdraft.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "madhav.bhagat@spotdraft.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "madhavbhagat@spotdraft.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "mbhagat@spotdraft.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "m.bhagat@spotdraft.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "madhav_bhagat@spotdraft.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "madhavb@spotdraft.com"
+      },
+      {
+       "pattern": "last",
+       "address": "bhagat@spotdraft.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Madhav+Bhagat+SpotDraft"
+    }
+   ],
+   "pitch": "applies AI to contract management for legal teams",
+   "id": "spotdraft"
+  },
+  {
+   "name": "Exotel",
+   "domain": "exotel.com",
+   "city": "Bengaluru",
+   "sector": "SaaS",
+   "sub_sector": "Cloud communications",
+   "stage": "Growth",
+   "founded": 2011,
+   "what": "Cloud telephony and customer-engagement platform for businesses in India and SE Asia.",
+   "tags": [
+    "saas",
+    "telecom",
+    "apis",
+    "b2b"
+   ],
+   "sources": [
+    "https://exotel.com/about-us/"
+   ],
+   "founders": [
+    {
+     "name": "Shivakumar Ganesan",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder and CEO of Exotel.",
+     "id": "exotel--shivakumar-ganesan",
+     "email": {
+      "address": "shivakumar@exotel.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "shivakumar@exotel.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "shivakumar.ganesan@exotel.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "shivakumarganesan@exotel.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "sganesan@exotel.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.ganesan@exotel.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "shivakumar_ganesan@exotel.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "shivakumarg@exotel.com"
+      },
+      {
+       "pattern": "last",
+       "address": "ganesan@exotel.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Shivakumar+Ganesan+Exotel"
+    }
+   ],
+   "pitch": "powers customer calls and messaging for businesses",
+   "id": "exotel"
+  },
+  {
+   "name": "Zepto",
+   "domain": "zeptonow.com",
+   "city": "Mumbai",
+   "sector": "Consumer",
+   "sub_sector": "Quick commerce",
+   "stage": "Late stage",
+   "founded": 2021,
+   "what": "10-minute grocery and essentials delivery from dark stores.",
+   "tags": [
+    "consumer",
+    "commerce",
+    "logistics",
+    "ops"
+   ],
+   "sources": [
+    "https://www.zeptonow.com/"
+   ],
+   "founders": [
+    {
+     "name": "Aadit Palicha",
+     "role": "Co-founder & CEO",
+     "education": [
+      "Stanford University"
+     ],
+     "companies": [
+      "KiranaKart"
+     ],
+     "hometown": "Mumbai",
+     "school": "",
+     "interests": [],
+     "bio": "Left Stanford to start KiranaKart, which became Zepto in 2021.",
+     "id": "zepto--aadit-palicha",
+     "email": {
+      "address": "aadit@zeptonow.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "aadit@zeptonow.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "aadit.palicha@zeptonow.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "aaditpalicha@zeptonow.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "apalicha@zeptonow.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.palicha@zeptonow.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "aadit_palicha@zeptonow.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "aaditp@zeptonow.com"
+      },
+      {
+       "pattern": "last",
+       "address": "palicha@zeptonow.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Aadit+Palicha+Zepto"
+    },
+    {
+     "name": "Kaivalya Vohra",
+     "role": "Co-founder",
+     "education": [
+      "Stanford University"
+     ],
+     "companies": [
+      "KiranaKart"
+     ],
+     "hometown": "Mumbai",
+     "school": "",
+     "interests": [],
+     "bio": "Left Stanford with Aadit Palicha to co-found Zepto.",
+     "id": "zepto--kaivalya-vohra",
+     "email": {
+      "address": "kaivalya@zeptonow.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "kaivalya@zeptonow.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "kaivalya.vohra@zeptonow.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "kaivalyavohra@zeptonow.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "kvohra@zeptonow.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "k.vohra@zeptonow.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "kaivalya_vohra@zeptonow.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "kaivalyav@zeptonow.com"
+      },
+      {
+       "pattern": "last",
+       "address": "vohra@zeptonow.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Kaivalya+Vohra+Zepto"
+    }
+   ],
+   "pitch": "delivers groceries in about ten minutes from dark stores",
+   "id": "zepto"
+  },
+  {
+   "name": "Rapido",
+   "domain": "rapido.bike",
+   "city": "Bengaluru",
+   "sector": "Consumer",
+   "sub_sector": "Mobility",
+   "stage": "Late stage",
+   "founded": 2015,
+   "what": "Bike-taxi, auto and cab platform built for affordable everyday mobility.",
+   "tags": [
+    "consumer",
+    "mobility",
+    "bharat",
+    "marketplace"
+   ],
+   "sources": [
+    "https://www.rapido.bike/",
+    "https://www.businesstoday.in/magazine/deep-dive/story/how-rapido-has-disrupted-the-ride-hailing-business-with-its-unique-business-model-and-offerings-412236-2024-01-08"
+   ],
+   "founders": [
+    {
+     "name": "Aravind Sanka",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Bhubaneswar"
+     ],
+     "companies": [
+      "Flipkart",
+      "theKarrier"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT graduate; worked at Flipkart and co-founded logistics startup theKarrier before pivoting it into Rapido.",
+     "id": "rapido--aravind-sanka",
+     "email": {
+      "address": "aravind@rapido.bike",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "aravind@rapido.bike"
+      },
+      {
+       "pattern": "first.last",
+       "address": "aravind.sanka@rapido.bike"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "aravindsanka@rapido.bike"
+      },
+      {
+       "pattern": "flast",
+       "address": "asanka@rapido.bike"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.sanka@rapido.bike"
+      },
+      {
+       "pattern": "first_last",
+       "address": "aravind_sanka@rapido.bike"
+      },
+      {
+       "pattern": "firstl",
+       "address": "aravinds@rapido.bike"
+      },
+      {
+       "pattern": "last",
+       "address": "sanka@rapido.bike"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Aravind+Sanka+Rapido"
+    },
+    {
+     "name": "Pavan Guntupalli",
+     "role": "Co-founder",
+     "education": [
+      "IIT Kharagpur"
+     ],
+     "companies": [
+      "Samsung",
+      "theKarrier"
+     ],
+     "hometown": "Telangana",
+     "school": "",
+     "interests": [
+      "stock trading"
+     ],
+     "bio": "IIT Kharagpur graduate; software developer at Samsung Research before Rapido.",
+     "id": "rapido--pavan-guntupalli",
+     "email": {
+      "address": "pavan@rapido.bike",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "pavan@rapido.bike"
+      },
+      {
+       "pattern": "first.last",
+       "address": "pavan.guntupalli@rapido.bike"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "pavanguntupalli@rapido.bike"
+      },
+      {
+       "pattern": "flast",
+       "address": "pguntupalli@rapido.bike"
+      },
+      {
+       "pattern": "f.last",
+       "address": "p.guntupalli@rapido.bike"
+      },
+      {
+       "pattern": "first_last",
+       "address": "pavan_guntupalli@rapido.bike"
+      },
+      {
+       "pattern": "firstl",
+       "address": "pavang@rapido.bike"
+      },
+      {
+       "pattern": "last",
+       "address": "guntupalli@rapido.bike"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Pavan+Guntupalli+Rapido"
+    },
+    {
+     "name": "Rishikesh SR",
+     "role": "Co-founder",
+     "education": [
+      "PES University"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "PES University alumnus; co-founded Rapido in 2015.",
+     "id": "rapido--rishikesh-sr",
+     "email": {
+      "address": "rishikesh@rapido.bike",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "rishikesh@rapido.bike"
+      },
+      {
+       "pattern": "first.last",
+       "address": "rishikesh.sr@rapido.bike"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "rishikeshsr@rapido.bike"
+      },
+      {
+       "pattern": "flast",
+       "address": "rsr@rapido.bike"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.sr@rapido.bike"
+      },
+      {
+       "pattern": "first_last",
+       "address": "rishikesh_sr@rapido.bike"
+      },
+      {
+       "pattern": "firstl",
+       "address": "rishikeshs@rapido.bike"
+      },
+      {
+       "pattern": "last",
+       "address": "sr@rapido.bike"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Rishikesh+SR+Rapido"
+    }
+   ],
+   "pitch": "made everyday travel affordable with bike taxis and autos",
+   "id": "rapido"
+  },
+  {
+   "name": "Pocket FM",
+   "domain": "pocketfm.com",
+   "city": "Bengaluru",
+   "sector": "Consumer",
+   "sub_sector": "Audio entertainment",
+   "stage": "Late stage",
+   "founded": 2018,
+   "what": "Audio series platform with AI-assisted storytelling; expanding into the US and Europe.",
+   "tags": [
+    "consumer",
+    "media",
+    "ai",
+    "global"
+   ],
+   "sources": [
+    "https://www.pocketfm.com/",
+    "https://yourstory.com/2024/04/how-pocket-fm-cracked-audio-entertainment-rohan-nayak-interview"
+   ],
+   "founders": [
+    {
+     "name": "Rohan Nayak",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Kharagpur"
+     ],
+     "companies": [
+      "Credit Suisse",
+      "Cube26",
+      "Paytm"
+     ],
+     "hometown": "New Delhi",
+     "school": "DPS R.K. Puram",
+     "interests": [
+      "anime",
+      "movies",
+      "storytelling"
+     ],
+     "bio": "IIT Kharagpur mechanical engineer; investment banker at Credit Suisse, then product lead at Cube26 and Paytm.",
+     "id": "pocket-fm--rohan-nayak",
+     "email": {
+      "address": "rohan@pocketfm.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "rohan@pocketfm.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "rohan.nayak@pocketfm.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "rohannayak@pocketfm.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "rnayak@pocketfm.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.nayak@pocketfm.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "rohan_nayak@pocketfm.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "rohann@pocketfm.com"
+      },
+      {
+       "pattern": "last",
+       "address": "nayak@pocketfm.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Rohan+Nayak+Pocket+FM"
+    },
+    {
+     "name": "Nishanth KS",
+     "role": "Co-founder",
+     "education": [
+      "IIT Kharagpur"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Kharagpur alumnus; co-founded Pocket FM in 2018.",
+     "id": "pocket-fm--nishanth-ks",
+     "email": {
+      "address": "nishanth@pocketfm.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "nishanth@pocketfm.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "nishanth.ks@pocketfm.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "nishanthks@pocketfm.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "nks@pocketfm.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "n.ks@pocketfm.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "nishanth_ks@pocketfm.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "nishanthk@pocketfm.com"
+      },
+      {
+       "pattern": "last",
+       "address": "ks@pocketfm.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Nishanth+KS+Pocket+FM"
+    },
+    {
+     "name": "Prateek Dixit",
+     "role": "Co-founder & CTO",
+     "education": [],
+     "companies": [
+      "Flipkart",
+      "Grofers",
+      "Hike"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "AI"
+     ],
+     "bio": "Engineering roles at Flipkart, Grofers and Hike; leads Pocket FM's AI and tech.",
+     "id": "pocket-fm--prateek-dixit",
+     "email": {
+      "address": "prateek@pocketfm.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "prateek@pocketfm.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "prateek.dixit@pocketfm.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "prateekdixit@pocketfm.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "pdixit@pocketfm.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "p.dixit@pocketfm.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "prateek_dixit@pocketfm.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "prateekd@pocketfm.com"
+      },
+      {
+       "pattern": "last",
+       "address": "dixit@pocketfm.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Prateek+Dixit+Pocket+FM"
+    }
+   ],
+   "pitch": "is building audio series and AI-assisted storytelling at global scale",
+   "id": "pocket-fm"
+  },
+  {
+   "name": "ShareChat",
+   "domain": "sharechat.com",
+   "city": "Bengaluru",
+   "sector": "Consumer",
+   "sub_sector": "Regional social media",
+   "stage": "Late stage",
+   "founded": 2015,
+   "what": "Indian-language social network (ShareChat) and short video (Moj).",
+   "tags": [
+    "consumer",
+    "social",
+    "bharat",
+    "ml"
+   ],
+   "sources": [
+    "https://sharechat.com/about"
+   ],
+   "founders": [
+    {
+     "name": "Ankush Sachdeva",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Kanpur"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Kanpur graduate; co-founded ShareChat with two batchmates.",
+     "id": "sharechat--ankush-sachdeva",
+     "email": {
+      "address": "ankush@sharechat.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "ankush@sharechat.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "ankush.sachdeva@sharechat.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "ankushsachdeva@sharechat.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "asachdeva@sharechat.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.sachdeva@sharechat.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "ankush_sachdeva@sharechat.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "ankushs@sharechat.com"
+      },
+      {
+       "pattern": "last",
+       "address": "sachdeva@sharechat.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Ankush+Sachdeva+ShareChat"
+    },
+    {
+     "name": "Bhanu Pratap Singh",
+     "role": "Co-founder",
+     "education": [
+      "IIT Kanpur"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Kanpur graduate; co-founder of ShareChat.",
+     "id": "sharechat--bhanu-pratap-singh",
+     "email": {
+      "address": "bhanu@sharechat.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "bhanu@sharechat.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "bhanu.singh@sharechat.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "bhanusingh@sharechat.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "bsingh@sharechat.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "b.singh@sharechat.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "bhanu_singh@sharechat.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "bhanus@sharechat.com"
+      },
+      {
+       "pattern": "last",
+       "address": "singh@sharechat.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Bhanu+Pratap+Singh+ShareChat"
+    },
+    {
+     "name": "Farid Ahsan",
+     "role": "Co-founder",
+     "education": [
+      "IIT Kanpur"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Kanpur graduate; co-founder of ShareChat.",
+     "id": "sharechat--farid-ahsan",
+     "email": {
+      "address": "farid@sharechat.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "farid@sharechat.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "farid.ahsan@sharechat.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "faridahsan@sharechat.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "fahsan@sharechat.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "f.ahsan@sharechat.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "farid_ahsan@sharechat.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "farida@sharechat.com"
+      },
+      {
+       "pattern": "last",
+       "address": "ahsan@sharechat.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Farid+Ahsan+ShareChat"
+    }
+   ],
+   "pitch": "built social media for India in Indian languages",
+   "id": "sharechat"
+  },
+  {
+   "name": "Unacademy",
+   "domain": "unacademy.com",
+   "city": "Bengaluru",
+   "sector": "Edtech",
+   "sub_sector": "Test prep",
+   "stage": "Late stage",
+   "founded": 2015,
+   "what": "Online learning for competitive exams; also runs language app AirLearn.",
+   "tags": [
+    "edtech",
+    "consumer"
+   ],
+   "sources": [
+    "https://unacademy.com/about"
+   ],
+   "founders": [
+    {
+     "name": "Gaurav Munjal",
+     "role": "Co-founder & CEO",
+     "education": [
+      "NMIMS"
+     ],
+     "companies": [
+      "Flatchat"
+     ],
+     "hometown": "Jaipur",
+     "school": "",
+     "interests": [],
+     "bio": "Started Unacademy as a YouTube channel in 2010; turned it into a company in 2015.",
+     "id": "unacademy--gaurav-munjal",
+     "email": {
+      "address": "gaurav@unacademy.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "gaurav@unacademy.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "gaurav.munjal@unacademy.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "gauravmunjal@unacademy.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "gmunjal@unacademy.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "g.munjal@unacademy.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "gaurav_munjal@unacademy.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "gauravm@unacademy.com"
+      },
+      {
+       "pattern": "last",
+       "address": "munjal@unacademy.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Gaurav+Munjal+Unacademy"
+    },
+    {
+     "name": "Roman Saini",
+     "role": "Co-founder",
+     "education": [
+      "AIIMS Delhi"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "teaching"
+     ],
+     "bio": "Doctor from AIIMS who cleared the civil services exam, then left the IAS to teach at Unacademy.",
+     "id": "unacademy--roman-saini",
+     "email": {
+      "address": "roman@unacademy.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "roman@unacademy.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "roman.saini@unacademy.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "romansaini@unacademy.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "rsaini@unacademy.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.saini@unacademy.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "roman_saini@unacademy.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "romans@unacademy.com"
+      },
+      {
+       "pattern": "last",
+       "address": "saini@unacademy.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Roman+Saini+Unacademy"
+    },
+    {
+     "name": "Hemesh Singh",
+     "role": "Co-founder & CTO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder and CTO of Unacademy.",
+     "id": "unacademy--hemesh-singh",
+     "email": {
+      "address": "hemesh@unacademy.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "hemesh@unacademy.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "hemesh.singh@unacademy.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "hemeshsingh@unacademy.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "hsingh@unacademy.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "h.singh@unacademy.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "hemesh_singh@unacademy.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "hemeshs@unacademy.com"
+      },
+      {
+       "pattern": "last",
+       "address": "singh@unacademy.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Hemesh+Singh+Unacademy"
+    }
+   ],
+   "pitch": "brought exam prep online for millions of learners",
+   "id": "unacademy"
+  },
+  {
+   "name": "Scaler",
+   "domain": "scaler.com",
+   "city": "Bengaluru",
+   "sector": "Edtech",
+   "sub_sector": "Tech upskilling",
+   "stage": "Growth",
+   "founded": 2019,
+   "what": "Upskilling programs for software engineers; also runs Scaler School of Technology.",
+   "tags": [
+    "edtech",
+    "engineering"
+   ],
+   "sources": [
+    "https://www.scaler.com/about/"
+   ],
+   "founders": [
+    {
+     "name": "Abhimanyu Saxena",
+     "role": "Co-founder",
+     "education": [
+      "IIIT Hyderabad"
+     ],
+     "companies": [
+      "InterviewBit",
+      "Fab.com"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIIT Hyderabad graduate; co-founded InterviewBit, then Scaler.",
+     "id": "scaler--abhimanyu-saxena",
+     "email": {
+      "address": "abhimanyu@scaler.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "abhimanyu@scaler.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "abhimanyu.saxena@scaler.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "abhimanyusaxena@scaler.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "asaxena@scaler.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.saxena@scaler.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "abhimanyu_saxena@scaler.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "abhimanyus@scaler.com"
+      },
+      {
+       "pattern": "last",
+       "address": "saxena@scaler.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Abhimanyu+Saxena+Scaler"
+    },
+    {
+     "name": "Anshuman Singh",
+     "role": "Co-founder",
+     "education": [
+      "IIIT Hyderabad"
+     ],
+     "companies": [
+      "Facebook",
+      "InterviewBit"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "competitive programming"
+     ],
+     "bio": "IIIT Hyderabad graduate; engineer at Facebook (Messenger) before co-founding InterviewBit and Scaler.",
+     "id": "scaler--anshuman-singh",
+     "email": {
+      "address": "anshuman@scaler.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "anshuman@scaler.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "anshuman.singh@scaler.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "anshumansingh@scaler.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "asingh@scaler.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.singh@scaler.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "anshuman_singh@scaler.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "anshumans@scaler.com"
+      },
+      {
+       "pattern": "last",
+       "address": "singh@scaler.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Anshuman+Singh+Scaler"
+    }
+   ],
+   "pitch": "upskills software engineers and runs a new school of technology",
+   "id": "scaler"
+  },
+  {
+   "name": "Cult.fit",
+   "domain": "cult.fit",
+   "city": "Bengaluru",
+   "sector": "Consumer",
+   "sub_sector": "Fitness & health",
+   "stage": "Late stage",
+   "founded": 2016,
+   "what": "Gyms, group workouts, at-home fitness and health services.",
+   "tags": [
+    "consumer",
+    "health",
+    "fitness"
+   ],
+   "sources": [
+    "https://www.cult.fit/"
+   ],
+   "founders": [
+    {
+     "name": "Mukesh Bansal",
+     "role": "Co-founder",
+     "education": [
+      "IIT Kanpur"
+     ],
+     "companies": [
+      "Myntra",
+      "Flipkart"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "fitness"
+     ],
+     "bio": "IIT Kanpur graduate; founded Myntra (acquired by Flipkart) before co-founding Cult.fit.",
+     "id": "cult-fit--mukesh-bansal",
+     "email": {
+      "address": "mukesh@cult.fit",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "mukesh@cult.fit"
+      },
+      {
+       "pattern": "first.last",
+       "address": "mukesh.bansal@cult.fit"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "mukeshbansal@cult.fit"
+      },
+      {
+       "pattern": "flast",
+       "address": "mbansal@cult.fit"
+      },
+      {
+       "pattern": "f.last",
+       "address": "m.bansal@cult.fit"
+      },
+      {
+       "pattern": "first_last",
+       "address": "mukesh_bansal@cult.fit"
+      },
+      {
+       "pattern": "firstl",
+       "address": "mukeshb@cult.fit"
+      },
+      {
+       "pattern": "last",
+       "address": "bansal@cult.fit"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Mukesh+Bansal+Cult.fit"
+    },
+    {
+     "name": "Ankit Nagori",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [
+      "Flipkart"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Former Flipkart executive; co-founded Cult.fit and later Curefoods.",
+     "id": "cult-fit--ankit-nagori",
+     "email": {
+      "address": "ankit@cult.fit",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "ankit@cult.fit"
+      },
+      {
+       "pattern": "first.last",
+       "address": "ankit.nagori@cult.fit"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "ankitnagori@cult.fit"
+      },
+      {
+       "pattern": "flast",
+       "address": "anagori@cult.fit"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.nagori@cult.fit"
+      },
+      {
+       "pattern": "first_last",
+       "address": "ankit_nagori@cult.fit"
+      },
+      {
+       "pattern": "firstl",
+       "address": "ankitn@cult.fit"
+      },
+      {
+       "pattern": "last",
+       "address": "nagori@cult.fit"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Ankit+Nagori+Cult.fit"
+    }
+   ],
+   "pitch": "made fitness and health services accessible across Indian cities",
+   "id": "cult-fit"
+  },
+  {
+   "name": "SUGAR Cosmetics",
+   "domain": "sugarcosmetics.com",
+   "city": "Mumbai",
+   "sector": "Consumer",
+   "sub_sector": "D2C beauty",
+   "stage": "Growth",
+   "founded": 2015,
+   "what": "Direct-to-consumer cosmetics brand with online and retail presence.",
+   "tags": [
+    "consumer",
+    "d2c",
+    "brand"
+   ],
+   "sources": [
+    "https://in.sugarcosmetics.com/pages/about-us"
+   ],
+   "founders": [
+    {
+     "name": "Vineeta Singh",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Madras",
+      "IIM Ahmedabad"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "marathons",
+      "triathlons"
+     ],
+     "bio": "IIT Madras and IIM Ahmedabad; co-founded SUGAR in 2015.",
+     "id": "sugar-cosmetics--vineeta-singh",
+     "email": {
+      "address": "vineeta@sugarcosmetics.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "vineeta@sugarcosmetics.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "vineeta.singh@sugarcosmetics.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "vineetasingh@sugarcosmetics.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "vsingh@sugarcosmetics.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "v.singh@sugarcosmetics.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "vineeta_singh@sugarcosmetics.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "vineetas@sugarcosmetics.com"
+      },
+      {
+       "pattern": "last",
+       "address": "singh@sugarcosmetics.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Vineeta+Singh+SUGAR+Cosmetics"
+    },
+    {
+     "name": "Kaushik Mukherjee",
+     "role": "Co-founder & COO",
+     "education": [
+      "IIM Ahmedabad"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIM Ahmedabad; co-founder and COO of SUGAR.",
+     "id": "sugar-cosmetics--kaushik-mukherjee",
+     "email": {
+      "address": "kaushik@sugarcosmetics.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "kaushik@sugarcosmetics.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "kaushik.mukherjee@sugarcosmetics.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "kaushikmukherjee@sugarcosmetics.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "kmukherjee@sugarcosmetics.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "k.mukherjee@sugarcosmetics.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "kaushik_mukherjee@sugarcosmetics.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "kaushikm@sugarcosmetics.com"
+      },
+      {
+       "pattern": "last",
+       "address": "mukherjee@sugarcosmetics.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Kaushik+Mukherjee+SUGAR+Cosmetics"
+    }
+   ],
+   "pitch": "built a homegrown beauty brand online and offline",
+   "id": "sugar-cosmetics"
+  },
+  {
+   "name": "Rebel Foods",
+   "domain": "rebelfoods.com",
+   "city": "Mumbai",
+   "sector": "Consumer",
+   "sub_sector": "Cloud kitchens",
+   "stage": "Late stage",
+   "founded": 2011,
+   "what": "Runs internet restaurant brands like Faasos, Behrouz and Oven Story from cloud kitchens.",
+   "tags": [
+    "consumer",
+    "food",
+    "ops"
+   ],
+   "sources": [
+    "https://www.rebelfoods.com/"
+   ],
+   "founders": [
+    {
+     "name": "Jaydeep Barman",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [
+      "Faasos"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founded Faasos, which grew into Rebel Foods.",
+     "id": "rebel-foods--jaydeep-barman",
+     "email": {
+      "address": "jaydeep@rebelfoods.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "jaydeep@rebelfoods.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "jaydeep.barman@rebelfoods.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "jaydeepbarman@rebelfoods.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "jbarman@rebelfoods.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "j.barman@rebelfoods.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "jaydeep_barman@rebelfoods.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "jaydeepb@rebelfoods.com"
+      },
+      {
+       "pattern": "last",
+       "address": "barman@rebelfoods.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Jaydeep+Barman+Rebel+Foods"
+    },
+    {
+     "name": "Kallol Banerjee",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [
+      "Faasos"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Faasos / Rebel Foods.",
+     "id": "rebel-foods--kallol-banerjee",
+     "email": {
+      "address": "kallol@rebelfoods.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "kallol@rebelfoods.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "kallol.banerjee@rebelfoods.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "kallolbanerjee@rebelfoods.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "kbanerjee@rebelfoods.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "k.banerjee@rebelfoods.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "kallol_banerjee@rebelfoods.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "kallolb@rebelfoods.com"
+      },
+      {
+       "pattern": "last",
+       "address": "banerjee@rebelfoods.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Kallol+Banerjee+Rebel+Foods"
+    }
+   ],
+   "pitch": "runs restaurant brands like Faasos and Behrouz from cloud kitchens",
+   "id": "rebel-foods"
+  },
+  {
+   "name": "OYO",
+   "domain": "oyorooms.com",
+   "city": "Gurugram",
+   "sector": "Consumer",
+   "sub_sector": "Travel & hospitality",
+   "stage": "Late stage",
+   "founded": 2013,
+   "what": "Hotel and homes platform across India, Europe and the US.",
+   "tags": [
+    "consumer",
+    "travel",
+    "marketplace"
+   ],
+   "sources": [
+    "https://www.oyorooms.com/about"
+   ],
+   "founders": [
+    {
+     "name": "Ritesh Agarwal",
+     "role": "Founder & CEO",
+     "education": [],
+     "companies": [],
+     "hometown": "Odisha",
+     "school": "",
+     "interests": [],
+     "bio": "Thiel Fellow from Odisha who started OYO at 19.",
+     "id": "oyo--ritesh-agarwal",
+     "email": {
+      "address": "ritesh@oyorooms.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "ritesh@oyorooms.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "ritesh.agarwal@oyorooms.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "riteshagarwal@oyorooms.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "ragarwal@oyorooms.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "r.agarwal@oyorooms.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "ritesh_agarwal@oyorooms.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "ritesha@oyorooms.com"
+      },
+      {
+       "pattern": "last",
+       "address": "agarwal@oyorooms.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Ritesh+Agarwal+OYO"
+    }
+   ],
+   "pitch": "is building a hotel and homes platform across India and abroad",
+   "id": "oyo"
+  },
+  {
+   "name": "Licious",
+   "domain": "licious.in",
+   "city": "Bengaluru",
+   "sector": "Consumer",
+   "sub_sector": "D2C meat & seafood",
+   "stage": "Late stage",
+   "founded": 2015,
+   "what": "Farm-to-fork fresh meat and seafood brand with its own cold chain.",
+   "tags": [
+    "consumer",
+    "d2c",
+    "supply chain"
+   ],
+   "sources": [
+    "https://www.licious.in/"
+   ],
+   "founders": [
+    {
+     "name": "Abhay Hanjura",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Licious.",
+     "id": "licious--abhay-hanjura",
+     "email": {
+      "address": "abhay@licious.in",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "abhay@licious.in"
+      },
+      {
+       "pattern": "first.last",
+       "address": "abhay.hanjura@licious.in"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "abhayhanjura@licious.in"
+      },
+      {
+       "pattern": "flast",
+       "address": "ahanjura@licious.in"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.hanjura@licious.in"
+      },
+      {
+       "pattern": "first_last",
+       "address": "abhay_hanjura@licious.in"
+      },
+      {
+       "pattern": "firstl",
+       "address": "abhayh@licious.in"
+      },
+      {
+       "pattern": "last",
+       "address": "hanjura@licious.in"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Abhay+Hanjura+Licious"
+    },
+    {
+     "name": "Vivek Gupta",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Licious.",
+     "id": "licious--vivek-gupta",
+     "email": {
+      "address": "vivek@licious.in",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "vivek@licious.in"
+      },
+      {
+       "pattern": "first.last",
+       "address": "vivek.gupta@licious.in"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "vivekgupta@licious.in"
+      },
+      {
+       "pattern": "flast",
+       "address": "vgupta@licious.in"
+      },
+      {
+       "pattern": "f.last",
+       "address": "v.gupta@licious.in"
+      },
+      {
+       "pattern": "first_last",
+       "address": "vivek_gupta@licious.in"
+      },
+      {
+       "pattern": "firstl",
+       "address": "vivekg@licious.in"
+      },
+      {
+       "pattern": "last",
+       "address": "gupta@licious.in"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Vivek+Gupta+Licious"
+    }
+   ],
+   "pitch": "built a fresh meat and seafood brand with its own cold chain",
+   "id": "licious"
+  },
+  {
+   "name": "Atomberg",
+   "domain": "atomberg.com",
+   "city": "Mumbai",
+   "sector": "Climate / hardware",
+   "sub_sector": "Energy-efficient appliances",
+   "stage": "Growth",
+   "founded": 2012,
+   "what": "BLDC-motor fans and appliances that use far less power; incubated at IIT Bombay's SINE.",
+   "tags": [
+    "hardware",
+    "climate",
+    "consumer",
+    "manufacturing"
+   ],
+   "sources": [
+    "https://atomberg.com/pages/about-us",
+    "https://acr.iitbombay.org/awards/manoj-meena/"
+   ],
+   "founders": [
+    {
+     "name": "Manoj Meena",
+     "role": "Founder & MD",
+     "education": [
+      "IIT Bombay"
+     ],
+     "companies": [],
+     "hometown": "Rajasthan",
+     "school": "",
+     "interests": [
+      "robotics",
+      "hockey"
+     ],
+     "bio": "IIT Bombay electrical engineering (dual degree, 2011); turned down an ISRO job to start Atomberg. Played on the IIT Bombay hockey team.",
+     "id": "atomberg--manoj-meena",
+     "email": {
+      "address": "manoj@atomberg.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "manoj@atomberg.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "manoj.meena@atomberg.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "manojmeena@atomberg.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "mmeena@atomberg.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "m.meena@atomberg.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "manoj_meena@atomberg.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "manojm@atomberg.com"
+      },
+      {
+       "pattern": "last",
+       "address": "meena@atomberg.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Manoj+Meena+Atomberg"
+    },
+    {
+     "name": "Sibabrata Das",
+     "role": "Co-founder",
+     "education": [
+      "IIT Bombay"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Bombay graduate who earlier ran an e-commerce startup; joined Atomberg in 2013.",
+     "id": "atomberg--sibabrata-das",
+     "email": {
+      "address": "sibabrata@atomberg.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "sibabrata@atomberg.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "sibabrata.das@atomberg.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "sibabratadas@atomberg.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "sdas@atomberg.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.das@atomberg.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "sibabrata_das@atomberg.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "sibabratad@atomberg.com"
+      },
+      {
+       "pattern": "last",
+       "address": "das@atomberg.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Sibabrata+Das+Atomberg"
+    }
+   ],
+   "pitch": "makes fans and appliances that use far less electricity",
+   "id": "atomberg"
+  },
+  {
+   "name": "Ultrahuman",
+   "domain": "ultrahuman.com",
+   "city": "Bengaluru",
+   "sector": "Consumer",
+   "sub_sector": "Health wearables",
+   "stage": "Growth",
+   "founded": 2019,
+   "what": "Smart ring and metabolic health wearables, made in India and sold globally.",
+   "tags": [
+    "hardware",
+    "health",
+    "consumer",
+    "global"
+   ],
+   "sources": [
+    "https://www.ultrahuman.com/"
+   ],
+   "founders": [
+    {
+     "name": "Mohit Kumar",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [
+      "Runnr",
+      "Zomato"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "fitness"
+     ],
+     "bio": "Founded delivery startup Runnr, acquired by Zomato, before Ultrahuman.",
+     "id": "ultrahuman--mohit-kumar",
+     "email": {
+      "address": "mohit@ultrahuman.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "mohit@ultrahuman.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "mohit.kumar@ultrahuman.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "mohitkumar@ultrahuman.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "mkumar@ultrahuman.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "m.kumar@ultrahuman.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "mohit_kumar@ultrahuman.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "mohitk@ultrahuman.com"
+      },
+      {
+       "pattern": "last",
+       "address": "kumar@ultrahuman.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Mohit+Kumar+Ultrahuman"
+    },
+    {
+     "name": "Vatsal Singhal",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Ultrahuman.",
+     "id": "ultrahuman--vatsal-singhal",
+     "email": {
+      "address": "vatsal@ultrahuman.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "vatsal@ultrahuman.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "vatsal.singhal@ultrahuman.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "vatsalsinghal@ultrahuman.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "vsinghal@ultrahuman.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "v.singhal@ultrahuman.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "vatsal_singhal@ultrahuman.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "vatsals@ultrahuman.com"
+      },
+      {
+       "pattern": "last",
+       "address": "singhal@ultrahuman.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Vatsal+Singhal+Ultrahuman"
+    }
+   ],
+   "pitch": "builds health wearables in India and sells them worldwide",
+   "id": "ultrahuman"
+  },
+  {
+   "name": "Skyroot Aerospace",
+   "domain": "skyroot.in",
+   "city": "Hyderabad",
+   "sector": "Deeptech",
+   "sub_sector": "Space launch",
+   "stage": "Growth",
+   "founded": 2018,
+   "what": "Private rocket maker; Vikram-1 became the first privately built Indian rocket to reach orbit in July 2026.",
+   "tags": [
+    "space",
+    "deeptech",
+    "hardware"
+   ],
+   "sources": [
+    "https://skyroot.in/about.html",
+    "https://www.theweekendleader.com/Headlines/77717/rocket-boys-at-skyroot-have-roots-in-isro.html"
+   ],
+   "founders": [
+    {
+     "name": "Pawan Kumar Chandana",
+     "role": "Co-founder & CEO",
+     "education": [
+      "IIT Kharagpur"
+     ],
+     "companies": [
+      "ISRO"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "rockets"
+     ],
+     "bio": "IIT Kharagpur mechanical engineer; ISRO scientist from 2012 to 2018 before founding Skyroot.",
+     "id": "skyroot-aerospace--pawan-kumar-chandana",
+     "email": {
+      "address": "pawan@skyroot.in",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "pawan@skyroot.in"
+      },
+      {
+       "pattern": "first.last",
+       "address": "pawan.chandana@skyroot.in"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "pawanchandana@skyroot.in"
+      },
+      {
+       "pattern": "flast",
+       "address": "pchandana@skyroot.in"
+      },
+      {
+       "pattern": "f.last",
+       "address": "p.chandana@skyroot.in"
+      },
+      {
+       "pattern": "first_last",
+       "address": "pawan_chandana@skyroot.in"
+      },
+      {
+       "pattern": "firstl",
+       "address": "pawanc@skyroot.in"
+      },
+      {
+       "pattern": "last",
+       "address": "chandana@skyroot.in"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Pawan+Kumar+Chandana+Skyroot+Aerospace"
+    },
+    {
+     "name": "Naga Bharath Daka",
+     "role": "Co-founder & COO",
+     "education": [
+      "IIT Madras"
+     ],
+     "companies": [
+      "ISRO",
+      "Xilinx"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Madras electrical engineer; avionics engineer at ISRO, then Xilinx, before co-founding Skyroot.",
+     "id": "skyroot-aerospace--naga-bharath-daka",
+     "email": {
+      "address": "naga@skyroot.in",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "naga@skyroot.in"
+      },
+      {
+       "pattern": "first.last",
+       "address": "naga.daka@skyroot.in"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "nagadaka@skyroot.in"
+      },
+      {
+       "pattern": "flast",
+       "address": "ndaka@skyroot.in"
+      },
+      {
+       "pattern": "f.last",
+       "address": "n.daka@skyroot.in"
+      },
+      {
+       "pattern": "first_last",
+       "address": "naga_daka@skyroot.in"
+      },
+      {
+       "pattern": "firstl",
+       "address": "nagad@skyroot.in"
+      },
+      {
+       "pattern": "last",
+       "address": "daka@skyroot.in"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Naga+Bharath+Daka+Skyroot+Aerospace"
+    }
+   ],
+   "pitch": "put the first privately built Indian rocket into orbit",
+   "id": "skyroot-aerospace"
+  },
+  {
+   "name": "Agnikul Cosmos",
+   "domain": "agnikul.in",
+   "city": "Chennai",
+   "sector": "Deeptech",
+   "sub_sector": "Space launch",
+   "stage": "Early (Seed–Series B)",
+   "founded": 2017,
+   "what": "Small-satellite launcher with 3D-printed engines; incubated at IIT Madras.",
+   "tags": [
+    "space",
+    "deeptech",
+    "3d printing"
+   ],
+   "sources": [
+    "https://agnikul.in/"
+   ],
+   "founders": [
+    {
+     "name": "Srinath Ravichandran",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [],
+     "hometown": "Chennai",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founded Agnikul at IIT Madras's incubator.",
+     "id": "agnikul-cosmos--srinath-ravichandran",
+     "email": {
+      "address": "srinath@agnikul.in",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "srinath@agnikul.in"
+      },
+      {
+       "pattern": "first.last",
+       "address": "srinath.ravichandran@agnikul.in"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "srinathravichandran@agnikul.in"
+      },
+      {
+       "pattern": "flast",
+       "address": "sravichandran@agnikul.in"
+      },
+      {
+       "pattern": "f.last",
+       "address": "s.ravichandran@agnikul.in"
+      },
+      {
+       "pattern": "first_last",
+       "address": "srinath_ravichandran@agnikul.in"
+      },
+      {
+       "pattern": "firstl",
+       "address": "srinathr@agnikul.in"
+      },
+      {
+       "pattern": "last",
+       "address": "ravichandran@agnikul.in"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Srinath+Ravichandran+Agnikul+Cosmos"
+    },
+    {
+     "name": "Moin SPM",
+     "role": "Co-founder & COO",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder and COO of Agnikul.",
+     "id": "agnikul-cosmos--moin-spm",
+     "email": {
+      "address": "moin@agnikul.in",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "moin@agnikul.in"
+      },
+      {
+       "pattern": "first.last",
+       "address": "moin.spm@agnikul.in"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "moinspm@agnikul.in"
+      },
+      {
+       "pattern": "flast",
+       "address": "mspm@agnikul.in"
+      },
+      {
+       "pattern": "f.last",
+       "address": "m.spm@agnikul.in"
+      },
+      {
+       "pattern": "first_last",
+       "address": "moin_spm@agnikul.in"
+      },
+      {
+       "pattern": "firstl",
+       "address": "moins@agnikul.in"
+      },
+      {
+       "pattern": "last",
+       "address": "spm@agnikul.in"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Moin+SPM+Agnikul+Cosmos"
+    }
+   ],
+   "pitch": "is building small-satellite launchers with 3D-printed engines",
+   "id": "agnikul-cosmos"
+  },
+  {
+   "name": "Pixxel",
+   "domain": "pixxel.space",
+   "city": "Bengaluru",
+   "sector": "Deeptech",
+   "sub_sector": "Hyperspectral satellites",
+   "stage": "Growth",
+   "founded": 2019,
+   "what": "Hyperspectral earth-imaging satellites (Fireflies) and analytics.",
+   "tags": [
+    "space",
+    "deeptech",
+    "earth observation",
+    "ml"
+   ],
+   "sources": [
+    "https://www.pixxel.space/about"
+   ],
+   "founders": [
+    {
+     "name": "Awais Ahmed",
+     "role": "Co-founder & CEO",
+     "education": [
+      "BITS Pilani"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "hyperloop"
+     ],
+     "bio": "BITS Pilani; met his co-founder on the student Hyperloop team before starting Pixxel.",
+     "id": "pixxel--awais-ahmed",
+     "email": {
+      "address": "awais@pixxel.space",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "awais@pixxel.space"
+      },
+      {
+       "pattern": "first.last",
+       "address": "awais.ahmed@pixxel.space"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "awaisahmed@pixxel.space"
+      },
+      {
+       "pattern": "flast",
+       "address": "aahmed@pixxel.space"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.ahmed@pixxel.space"
+      },
+      {
+       "pattern": "first_last",
+       "address": "awais_ahmed@pixxel.space"
+      },
+      {
+       "pattern": "firstl",
+       "address": "awaisa@pixxel.space"
+      },
+      {
+       "pattern": "last",
+       "address": "ahmed@pixxel.space"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Awais+Ahmed+Pixxel"
+    },
+    {
+     "name": "Kshitij Khandelwal",
+     "role": "Co-founder & CTO",
+     "education": [
+      "BITS Pilani"
+     ],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "hyperloop"
+     ],
+     "bio": "BITS Pilani; co-founder and CTO of Pixxel.",
+     "id": "pixxel--kshitij-khandelwal",
+     "email": {
+      "address": "kshitij@pixxel.space",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "kshitij@pixxel.space"
+      },
+      {
+       "pattern": "first.last",
+       "address": "kshitij.khandelwal@pixxel.space"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "kshitijkhandelwal@pixxel.space"
+      },
+      {
+       "pattern": "flast",
+       "address": "kkhandelwal@pixxel.space"
+      },
+      {
+       "pattern": "f.last",
+       "address": "k.khandelwal@pixxel.space"
+      },
+      {
+       "pattern": "first_last",
+       "address": "kshitij_khandelwal@pixxel.space"
+      },
+      {
+       "pattern": "firstl",
+       "address": "kshitijk@pixxel.space"
+      },
+      {
+       "pattern": "last",
+       "address": "khandelwal@pixxel.space"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Kshitij+Khandelwal+Pixxel"
+    }
+   ],
+   "pitch": "is putting hyperspectral imaging satellites in orbit",
+   "id": "pixxel"
+  },
+  {
+   "name": "Exponent Energy",
+   "domain": "exponent.energy",
+   "city": "Bengaluru",
+   "sector": "Climate / hardware",
+   "sub_sector": "EV fast charging",
+   "stage": "Early (Seed–Series B)",
+   "founded": 2020,
+   "what": "15-minute rapid charging for commercial EVs: battery packs, chargers and network.",
+   "tags": [
+    "climate",
+    "ev",
+    "hardware",
+    "energy"
+   ],
+   "sources": [
+    "https://www.exponent.energy/",
+    "https://inc42.com/buzz/exponent-energy-cofounder-sanjay-jagannath-steps-down/"
+   ],
+   "founders": [
+    {
+     "name": "Arun Vinayak",
+     "role": "Co-founder & CEO",
+     "education": [],
+     "companies": [
+      "Ather Energy"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [
+      "vehicles"
+     ],
+     "bio": "IIT mechanical engineer who built his first vehicle at 16; founding partner and CPO at Ather Energy for seven years. (Co-founder Sanjay Byalal has since left, so he is not listed.)",
+     "id": "exponent-energy--arun-vinayak",
+     "email": {
+      "address": "arun@exponent.energy",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "arun@exponent.energy"
+      },
+      {
+       "pattern": "first.last",
+       "address": "arun.vinayak@exponent.energy"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "arunvinayak@exponent.energy"
+      },
+      {
+       "pattern": "flast",
+       "address": "avinayak@exponent.energy"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.vinayak@exponent.energy"
+      },
+      {
+       "pattern": "first_last",
+       "address": "arun_vinayak@exponent.energy"
+      },
+      {
+       "pattern": "firstl",
+       "address": "arunv@exponent.energy"
+      },
+      {
+       "pattern": "last",
+       "address": "vinayak@exponent.energy"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Arun+Vinayak+Exponent+Energy"
+    }
+   ],
+   "pitch": "is making 15-minute charging real for commercial EVs",
+   "id": "exponent-energy"
+  },
+  {
+   "name": "Even Healthcare",
+   "domain": "even.in",
+   "city": "Bengaluru",
+   "sector": "Healthtech",
+   "sub_sector": "Managed care / hospitals",
+   "stage": "Early (Seed–Series B)",
+   "founded": 2020,
+   "what": "Membership health plans paired with its own hospitals.",
+   "tags": [
+    "healthtech",
+    "insurance",
+    "consumer"
+   ],
+   "sources": [
+    "https://even.in/about"
+   ],
+   "founders": [
+    {
+     "name": "Mayank Banerjee",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Even Healthcare.",
+     "id": "even-healthcare--mayank-banerjee",
+     "email": {
+      "address": "mayank@even.in",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "mayank@even.in"
+      },
+      {
+       "pattern": "first.last",
+       "address": "mayank.banerjee@even.in"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "mayankbanerjee@even.in"
+      },
+      {
+       "pattern": "flast",
+       "address": "mbanerjee@even.in"
+      },
+      {
+       "pattern": "f.last",
+       "address": "m.banerjee@even.in"
+      },
+      {
+       "pattern": "first_last",
+       "address": "mayank_banerjee@even.in"
+      },
+      {
+       "pattern": "firstl",
+       "address": "mayankb@even.in"
+      },
+      {
+       "pattern": "last",
+       "address": "banerjee@even.in"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Mayank+Banerjee+Even+Healthcare"
+    },
+    {
+     "name": "Matilde Giglio",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Even Healthcare.",
+     "id": "even-healthcare--matilde-giglio",
+     "email": {
+      "address": "matilde@even.in",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "matilde@even.in"
+      },
+      {
+       "pattern": "first.last",
+       "address": "matilde.giglio@even.in"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "matildegiglio@even.in"
+      },
+      {
+       "pattern": "flast",
+       "address": "mgiglio@even.in"
+      },
+      {
+       "pattern": "f.last",
+       "address": "m.giglio@even.in"
+      },
+      {
+       "pattern": "first_last",
+       "address": "matilde_giglio@even.in"
+      },
+      {
+       "pattern": "firstl",
+       "address": "matildeg@even.in"
+      },
+      {
+       "pattern": "last",
+       "address": "giglio@even.in"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Matilde+Giglio+Even+Healthcare"
+    },
+    {
+     "name": "Alessandro Ialongo",
+     "role": "Co-founder",
+     "education": [],
+     "companies": [],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "Co-founder of Even Healthcare.",
+     "id": "even-healthcare--alessandro-ialongo",
+     "email": {
+      "address": "alessandro@even.in",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "alessandro@even.in"
+      },
+      {
+       "pattern": "first.last",
+       "address": "alessandro.ialongo@even.in"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "alessandroialongo@even.in"
+      },
+      {
+       "pattern": "flast",
+       "address": "aialongo@even.in"
+      },
+      {
+       "pattern": "f.last",
+       "address": "a.ialongo@even.in"
+      },
+      {
+       "pattern": "first_last",
+       "address": "alessandro_ialongo@even.in"
+      },
+      {
+       "pattern": "firstl",
+       "address": "alessandroi@even.in"
+      },
+      {
+       "pattern": "last",
+       "address": "ialongo@even.in"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Alessandro+Ialongo+Even+Healthcare"
+    }
+   ],
+   "pitch": "pairs membership health plans with its own hospitals",
+   "id": "even-healthcare"
+  },
+  {
+   "name": "InMobi",
+   "domain": "inmobi.com",
+   "city": "Bengaluru",
+   "sector": "Adtech",
+   "sub_sector": "Mobile advertising & Glance",
+   "stage": "Late stage",
+   "founded": 2007,
+   "what": "Mobile advertising and marketing cloud; parent of lock-screen platform Glance.",
+   "tags": [
+    "adtech",
+    "ml",
+    "global"
+   ],
+   "sources": [
+    "https://www.inmobi.com/company/"
+   ],
+   "founders": [
+    {
+     "name": "Naveen Tewari",
+     "role": "Founder & CEO",
+     "education": [
+      "IIT Kanpur",
+      "Harvard Business School"
+     ],
+     "companies": [
+      "McKinsey"
+     ],
+     "hometown": "",
+     "school": "",
+     "interests": [],
+     "bio": "IIT Kanpur and Harvard Business School; worked at McKinsey before founding InMobi.",
+     "id": "inmobi--naveen-tewari",
+     "email": {
+      "address": "naveen@inmobi.com",
+      "status": "unverified",
+      "method": "pattern_guess",
+      "mx_provider": "",
+      "checked_at": ""
+     },
+     "email_candidates": [
+      {
+       "pattern": "first",
+       "address": "naveen@inmobi.com"
+      },
+      {
+       "pattern": "first.last",
+       "address": "naveen.tewari@inmobi.com"
+      },
+      {
+       "pattern": "firstlast",
+       "address": "naveentewari@inmobi.com"
+      },
+      {
+       "pattern": "flast",
+       "address": "ntewari@inmobi.com"
+      },
+      {
+       "pattern": "f.last",
+       "address": "n.tewari@inmobi.com"
+      },
+      {
+       "pattern": "first_last",
+       "address": "naveen_tewari@inmobi.com"
+      },
+      {
+       "pattern": "firstl",
+       "address": "naveent@inmobi.com"
+      },
+      {
+       "pattern": "last",
+       "address": "tewari@inmobi.com"
+      }
+     ],
+     "linkedin_search": "https://www.linkedin.com/search/results/people/?keywords=Naveen+Tewari+InMobi"
+    }
+   ],
+   "pitch": "built a global mobile advertising business from Bengaluru",
+   "id": "inmobi"
+  }
+ ]
+}
